@@ -4,11 +4,11 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-11-29T03:27:02.797738+00:00",
+    "last_updated": "2026-11-29T19:03:05.492185+00:00",
     "avg_goals": 1.35,
-    "total_matches": 115,
-    "total_goals": 342,
-    "avg_real": 1.487
+    "total_matches": 117,
+    "total_goals": 349,
+    "avg_real": 1.491
   },
   "standings": [
     {
@@ -30,6 +30,16 @@
       "d": 3,
       "l": 3,
       "pts": 24
+    },
+    {
+      "team": "Marseille",
+      "pj": 12,
+      "gf": 26,
+      "ga": 17,
+      "w": 7,
+      "d": 0,
+      "l": 5,
+      "pts": 21
     },
     {
       "team": "Brest",
@@ -72,16 +82,6 @@
       "pts": 20
     },
     {
-      "team": "Marseille",
-      "pj": 11,
-      "gf": 24,
-      "ga": 17,
-      "w": 6,
-      "d": 0,
-      "l": 5,
-      "pts": 18
-    },
-    {
       "team": "Lens",
       "pj": 12,
       "gf": 23,
@@ -89,6 +89,16 @@
       "w": 5,
       "d": 2,
       "l": 5,
+      "pts": 17
+    },
+    {
+      "team": "Toulouse",
+      "pj": 12,
+      "gf": 19,
+      "ga": 17,
+      "w": 4,
+      "d": 5,
+      "l": 3,
       "pts": 17
     },
     {
@@ -103,12 +113,12 @@
     },
     {
       "team": "Rennes",
-      "pj": 11,
-      "gf": 22,
-      "ga": 22,
+      "pj": 12,
+      "gf": 24,
+      "ga": 25,
       "w": 5,
       "d": 2,
-      "l": 4,
+      "l": 5,
       "pts": 17
     },
     {
@@ -120,16 +130,6 @@
       "d": 4,
       "l": 4,
       "pts": 16
-    },
-    {
-      "team": "Toulouse",
-      "pj": 11,
-      "gf": 16,
-      "ga": 15,
-      "w": 3,
-      "d": 5,
-      "l": 3,
-      "pts": 14
     },
     {
       "team": "Le Mans",
@@ -152,20 +152,20 @@
       "pts": 13
     },
     {
-      "team": "Auxerre",
-      "pj": 11,
-      "gf": 14,
-      "ga": 25,
-      "w": 3,
-      "d": 2,
-      "l": 6,
-      "pts": 11
-    },
-    {
       "team": "Troyes",
       "pj": 12,
       "gf": 11,
       "ga": 22,
+      "w": 3,
+      "d": 2,
+      "l": 7,
+      "pts": 11
+    },
+    {
+      "team": "Auxerre",
+      "pj": 12,
+      "gf": 14,
+      "ga": 27,
       "w": 3,
       "d": 2,
       "l": 7,
@@ -1282,6 +1282,22 @@
       "hg": 2,
       "ag": 0,
       "matchday": 12
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "hg": 0,
+      "ag": 2,
+      "matchday": 12
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Toulouse",
+      "away": "Rennes",
+      "hg": 3,
+      "ag": 2,
+      "matchday": 12
     }
   ],
   "fixtures": [
@@ -1290,20 +1306,6 @@
       "time": "02:45 PM",
       "home": "Lyon",
       "away": "Monaco",
-      "matchday": 12
-    },
-    {
-      "date": "2026-11-29",
-      "time": "09:00 AM",
-      "home": "Auxerre",
-      "away": "Marseille",
-      "matchday": 12
-    },
-    {
-      "date": "2026-11-29",
-      "time": "11:15 AM",
-      "home": "Toulouse",
-      "away": "Rennes",
       "matchday": 12
     },
     {
