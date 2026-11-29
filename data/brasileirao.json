@@ -4,11 +4,11 @@
     "league_key": "brasileirao",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-11-28T04:28:31.177247+00:00",
+    "last_updated": "2026-11-29T03:26:58.516562+00:00",
     "avg_goals": 1.35,
-    "total_matches": 363,
-    "total_goals": 963,
-    "avg_real": 1.326
+    "total_matches": 364,
+    "total_goals": 966,
+    "avg_real": 1.327
   },
   "standings": [
     {
@@ -63,11 +63,11 @@
     },
     {
       "team": "Bahia",
-      "gf": 50,
-      "ga": 46,
-      "pj": 36,
-      "pts": 54,
-      "w": 14,
+      "gf": 52,
+      "ga": 47,
+      "pj": 37,
+      "pts": 57,
+      "w": 15,
       "d": 12,
       "l": 10
     },
@@ -143,13 +143,13 @@
     },
     {
       "team": "Botafogo",
-      "gf": 47,
-      "ga": 58,
-      "pj": 36,
+      "gf": 48,
+      "ga": 60,
+      "pj": 37,
       "pts": 43,
       "w": 11,
       "d": 10,
-      "l": 15
+      "l": 16
     },
     {
       "team": "Corinthians",

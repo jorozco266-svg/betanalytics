@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-11-28T18:42:59.858535+00:00",
+    "last_updated": "2026-11-29T03:26:59.789102+00:00",
     "avg_goals": 1.4,
-    "total_matches": 115,
-    "total_goals": 320,
-    "avg_real": 1.391
+    "total_matches": 116,
+    "total_goals": 324,
+    "avg_real": 1.397
   },
   "standings": [
     {
@@ -112,6 +112,16 @@
       "pts": 15
     },
     {
+      "team": "Aston Villa",
+      "pj": 13,
+      "gf": 16,
+      "ga": 23,
+      "w": 3,
+      "d": 6,
+      "l": 4,
+      "pts": 15
+    },
+    {
       "team": "Hull City",
       "pj": 11,
       "gf": 13,
@@ -119,16 +129,6 @@
       "w": 3,
       "d": 5,
       "l": 3,
-      "pts": 14
-    },
-    {
-      "team": "Aston Villa",
-      "pj": 12,
-      "gf": 14,
-      "ga": 21,
-      "w": 3,
-      "d": 5,
-      "l": 4,
       "pts": 14
     },
     {
@@ -152,6 +152,16 @@
       "pts": 12
     },
     {
+      "team": "Ipswich Town",
+      "pj": 12,
+      "gf": 17,
+      "ga": 24,
+      "w": 3,
+      "d": 3,
+      "l": 6,
+      "pts": 12
+    },
+    {
       "team": "Coventry City",
       "pj": 12,
       "gf": 13,
@@ -169,16 +179,6 @@
       "w": 2,
       "d": 5,
       "l": 4,
-      "pts": 11
-    },
-    {
-      "team": "Ipswich Town",
-      "pj": 11,
-      "gf": 15,
-      "ga": 22,
-      "w": 3,
-      "d": 2,
-      "l": 6,
       "pts": 11
     },
     {
@@ -1151,6 +1151,14 @@
       "away": "Brentford",
       "hg": 0,
       "ag": 4,
+      "matchday": 12
+    },
+    {
+      "date": "2026-11-28",
+      "home": "Ipswich Town",
+      "away": "Aston Villa",
+      "hg": 2,
+      "ag": 2,
       "matchday": 12
     }
   ],
