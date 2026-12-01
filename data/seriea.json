@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-11-30T23:57:19.218062+00:00",
+    "last_updated": "2026-12-01T11:26:27.563367+00:00",
     "avg_goals": 1.3,
     "total_matches": 138,
     "total_goals": 420,
@@ -1528,6 +1528,13 @@
       "home": "Venezia",
       "away": "Sassuolo",
       "matchday": 14
+    },
+    {
+      "date": "2026-12-11",
+      "time": "02:45 PM",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "matchday": 15
     }
   ],
   "hist_season": {

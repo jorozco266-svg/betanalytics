@@ -4,7 +4,7 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-11-30T03:54:30.824896+00:00",
+    "last_updated": "2026-12-01T11:26:28.538264+00:00",
     "avg_goals": 1.35,
     "total_matches": 118,
     "total_goals": 353,
@@ -1371,6 +1371,13 @@
       "home": "Rennes",
       "away": "Brest",
       "matchday": 13
+    },
+    {
+      "date": "2026-12-11",
+      "time": "02:45 PM",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "matchday": 14
     }
   ],
   "hist_season": {
