@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-11-30T03:54:28.379914+00:00",
+    "last_updated": "2026-12-02T08:34:13.506172+00:00",
     "avg_goals": 1.4,
-    "total_matches": 122,
-    "total_goals": 341,
-    "avg_real": 1.398
+    "total_matches": 123,
+    "total_goals": 343,
+    "avg_real": 1.394
   },
   "standings": [
     {
@@ -142,6 +142,16 @@
       "pts": 15
     },
     {
+      "team": "Coventry City",
+      "pj": 13,
+      "gf": 15,
+      "ga": 24,
+      "w": 5,
+      "d": 0,
+      "l": 8,
+      "pts": 15
+    },
+    {
       "team": "Nottingham Forest",
       "pj": 13,
       "gf": 12,
@@ -153,22 +163,12 @@
     },
     {
       "team": "Ipswich Town",
-      "pj": 12,
+      "pj": 13,
       "gf": 17,
-      "ga": 24,
+      "ga": 26,
       "w": 3,
       "d": 3,
-      "l": 6,
-      "pts": 12
-    },
-    {
-      "team": "Coventry City",
-      "pj": 12,
-      "gf": 13,
-      "ga": 24,
-      "w": 4,
-      "d": 0,
-      "l": 8,
+      "l": 7,
       "pts": 12
     },
     {
@@ -1208,16 +1208,17 @@
       "hg": 2,
       "ag": 2,
       "matchday": 12
+    },
+    {
+      "date": "2026-12-01",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "hg": 2,
+      "ag": 0,
+      "matchday": 13
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-01",
-      "time": "03:00 PM",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "matchday": 13
-    },
     {
       "date": "2026-12-02",
       "time": "02:30 PM",
@@ -1350,6 +1351,34 @@
       "home": "Tottenham",
       "away": "Arsenal",
       "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "home": "Ipswich Town",
+      "away": "Newcastle",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "home": "Fulham",
+      "away": "Brentford",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:30 PM",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "matchday": 15
     }
   ],
   "hist_season": {
