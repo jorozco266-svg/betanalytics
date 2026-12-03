@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-03T13:10:17.259583+00:00",
+    "last_updated": "2026-12-03T21:57:29.380510+00:00",
     "avg_goals": 1.4,
     "total_matches": 131,
     "total_goals": 361,
@@ -1283,13 +1283,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-03",
-      "time": "03:00 PM",
-      "home": "Tottenham",
-      "away": "Fulham",
-      "matchday": 13
-    },
     {
       "date": "2026-12-05",
       "time": "03:00 PM",
