@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-02T08:34:14.725406+00:00",
+    "last_updated": "2026-12-03T13:10:18.033740+00:00",
     "avg_goals": 1.3,
     "total_matches": 138,
     "total_goals": 420,
@@ -1555,6 +1555,34 @@
       "time": "12:00 PM",
       "home": "Lecce",
       "away": "Sassuolo",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-13",
+      "time": "02:45 PM",
+      "home": "Napoli",
+      "away": "AC Milan",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-13",
+      "time": "06:30 AM",
+      "home": "Lazio",
+      "away": "Roma",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-13",
+      "time": "09:00 AM",
+      "home": "Inter Milan",
+      "away": "Torino",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-13",
+      "time": "12:00 PM",
+      "home": "Parma Calcio 1913",
+      "away": "Fiorentina",
       "matchday": 15
     }
   ],

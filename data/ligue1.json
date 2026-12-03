@@ -4,7 +4,7 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-02T08:34:15.965583+00:00",
+    "last_updated": "2026-12-03T13:10:19.079689+00:00",
     "avg_goals": 1.35,
     "total_matches": 118,
     "total_goals": 353,
@@ -1412,6 +1412,27 @@
       "time": "11:15 AM",
       "home": "Paris Saint-Germain",
       "away": "Paris FC",
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-13",
+      "time": "02:45 PM",
+      "home": "Lyon",
+      "away": "Marseille",
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-13",
+      "time": "09:00 AM",
+      "home": "Lorient",
+      "away": "Lille",
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-13",
+      "time": "11:15 AM",
+      "home": "Rennes",
+      "away": "Monaco",
       "matchday": 14
     }
   ],
