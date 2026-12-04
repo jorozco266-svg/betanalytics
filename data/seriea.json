@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-03T13:10:18.033740+00:00",
+    "last_updated": "2026-12-04T11:24:34.512764+00:00",
     "avg_goals": 1.3,
     "total_matches": 138,
     "total_goals": 420,
@@ -1583,6 +1583,20 @@
       "time": "12:00 PM",
       "home": "Parma Calcio 1913",
       "away": "Fiorentina",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-14",
+      "time": "02:45 PM",
+      "home": "Juventus",
+      "away": "Monza",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:30 PM",
+      "home": "Atalanta",
+      "away": "Genoa",
       "matchday": 15
     }
   ],

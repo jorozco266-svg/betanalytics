@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-03T21:57:29.380510+00:00",
+    "last_updated": "2026-12-04T11:24:33.530448+00:00",
     "avg_goals": 1.4,
-    "total_matches": 131,
-    "total_goals": 361,
-    "avg_real": 1.378
+    "total_matches": 132,
+    "total_goals": 363,
+    "avg_real": 1.375
   },
   "standings": [
     {
@@ -82,6 +82,16 @@
       "pts": 20
     },
     {
+      "team": "Tottenham",
+      "pj": 13,
+      "gf": 15,
+      "ga": 12,
+      "w": 5,
+      "d": 4,
+      "l": 4,
+      "pts": 19
+    },
+    {
       "team": "Chelsea",
       "pj": 13,
       "gf": 24,
@@ -109,16 +119,6 @@
       "w": 4,
       "d": 6,
       "l": 3,
-      "pts": 18
-    },
-    {
-      "team": "Tottenham",
-      "pj": 12,
-      "gf": 14,
-      "ga": 11,
-      "w": 5,
-      "d": 3,
-      "l": 4,
       "pts": 18
     },
     {
@@ -162,6 +162,16 @@
       "pts": 13
     },
     {
+      "team": "Fulham",
+      "pj": 13,
+      "gf": 13,
+      "ga": 16,
+      "w": 2,
+      "d": 6,
+      "l": 5,
+      "pts": 12
+    },
+    {
       "team": "Ipswich Town",
       "pj": 13,
       "gf": 17,
@@ -170,16 +180,6 @@
       "d": 3,
       "l": 7,
       "pts": 12
-    },
-    {
-      "team": "Fulham",
-      "pj": 12,
-      "gf": 12,
-      "ga": 15,
-      "w": 2,
-      "d": 5,
-      "l": 5,
-      "pts": 11
     },
     {
       "team": "Sunderland",
@@ -1280,6 +1280,14 @@
       "hg": 0,
       "ag": 0,
       "matchday": 13
+    },
+    {
+      "date": "2026-12-03",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 13
     }
   ],
   "fixtures": [
@@ -1414,6 +1422,13 @@
       "time": "11:30 AM",
       "home": "Coventry City",
       "away": "Aston Villa",
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-14",
+      "time": "03:00 PM",
+      "home": "Hull City",
+      "away": "Tottenham",
       "matchday": 15
     }
   ],
