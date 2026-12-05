@@ -4,22 +4,22 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-03T13:10:19.079689+00:00",
+    "last_updated": "2026-12-05T04:01:44.660545+00:00",
     "avg_goals": 1.35,
-    "total_matches": 118,
-    "total_goals": 353,
-    "avg_real": 1.496
+    "total_matches": 119,
+    "total_goals": 355,
+    "avg_real": 1.492
   },
   "standings": [
     {
       "team": "Paris Saint-Germain",
-      "pj": 12,
-      "gf": 27,
+      "pj": 13,
+      "gf": 29,
       "ga": 12,
-      "w": 9,
+      "w": 10,
       "d": 2,
       "l": 1,
-      "pts": 29
+      "pts": 32
     },
     {
       "team": "Paris FC",
@@ -103,12 +103,12 @@
     },
     {
       "team": "Toulouse",
-      "pj": 12,
+      "pj": 13,
       "gf": 19,
-      "ga": 17,
+      "ga": 19,
       "w": 4,
       "d": 5,
-      "l": 3,
+      "l": 4,
       "pts": 17
     },
     {
@@ -1306,16 +1306,17 @@
       "hg": 1,
       "ag": 3,
       "matchday": 12
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "hg": 0,
+      "ag": 2,
+      "matchday": 13
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-04",
-      "time": "02:45 PM",
-      "home": "Toulouse",
-      "away": "Paris Saint-Germain",
-      "matchday": 13
-    },
     {
       "date": "2026-12-05",
       "time": "02:45 PM",
