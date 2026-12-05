@@ -4,11 +4,11 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-05T04:01:43.478439+00:00",
+    "last_updated": "2026-12-05T19:09:03.153168+00:00",
     "avg_goals": 1.3,
-    "total_matches": 139,
-    "total_goals": 421,
-    "avg_real": 1.514
+    "total_matches": 141,
+    "total_goals": 431,
+    "avg_real": 1.528
   },
   "standings": [
     {
@@ -32,6 +32,16 @@
       "pts": 33
     },
     {
+      "team": "Inter Milan",
+      "pj": 14,
+      "gf": 40,
+      "ga": 21,
+      "w": 10,
+      "d": 3,
+      "l": 1,
+      "pts": 33
+    },
+    {
       "team": "AC Milan",
       "pj": 14,
       "gf": 31,
@@ -42,34 +52,24 @@
       "pts": 33
     },
     {
-      "team": "Inter Milan",
-      "pj": 13,
-      "gf": 36,
-      "ga": 17,
-      "w": 10,
-      "d": 2,
-      "l": 1,
-      "pts": 32
-    },
-    {
       "team": "Como",
-      "pj": 13,
+      "pj": 14,
       "gf": 23,
-      "ga": 10,
+      "ga": 12,
       "w": 9,
       "d": 2,
-      "l": 2,
+      "l": 3,
       "pts": 29
     },
     {
       "team": "Frosinone",
-      "pj": 13,
-      "gf": 28,
-      "ga": 20,
+      "pj": 14,
+      "gf": 32,
+      "ga": 24,
       "w": 7,
-      "d": 2,
+      "d": 3,
       "l": 4,
-      "pts": 23
+      "pts": 24
     },
     {
       "team": "Bologna",
@@ -143,13 +143,13 @@
     },
     {
       "team": "Monza",
-      "pj": 13,
-      "gf": 20,
+      "pj": 14,
+      "gf": 22,
       "ga": 29,
-      "w": 3,
+      "w": 4,
       "d": 1,
       "l": 9,
-      "pts": 10
+      "pts": 13
     },
     {
       "team": "Lecce",
@@ -1464,6 +1464,22 @@
       "hg": 1,
       "ag": 0,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Monza",
+      "away": "Como",
+      "hg": 2,
+      "ag": 0,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Frosinone",
+      "away": "Inter Milan",
+      "hg": 4,
+      "ag": 4,
+      "matchday": 14
     }
   ],
   "fixtures": [
@@ -1472,20 +1488,6 @@
       "time": "02:45 PM",
       "home": "Napoli",
       "away": "Lecce",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-05",
-      "time": "09:00 AM",
-      "home": "Monza",
-      "away": "Como",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-05",
-      "time": "12:00 PM",
-      "home": "Frosinone",
-      "away": "Inter Milan",
       "matchday": 14
     },
     {

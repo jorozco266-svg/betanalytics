@@ -4,11 +4,11 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-05T04:01:44.660545+00:00",
+    "last_updated": "2026-12-05T19:09:04.276092+00:00",
     "avg_goals": 1.35,
-    "total_matches": 119,
-    "total_goals": 355,
-    "avg_real": 1.492
+    "total_matches": 120,
+    "total_goals": 357,
+    "avg_real": 1.488
   },
   "standings": [
     {
@@ -32,6 +32,16 @@
       "pts": 24
     },
     {
+      "team": "Lille",
+      "pj": 13,
+      "gf": 16,
+      "ga": 11,
+      "w": 6,
+      "d": 4,
+      "l": 3,
+      "pts": 22
+    },
+    {
       "team": "Marseille",
       "pj": 12,
       "gf": 26,
@@ -46,16 +56,6 @@
       "pj": 12,
       "gf": 20,
       "ga": 12,
-      "w": 6,
-      "d": 3,
-      "l": 3,
-      "pts": 21
-    },
-    {
-      "team": "Lille",
-      "pj": 12,
-      "gf": 15,
-      "ga": 10,
       "w": 6,
       "d": 3,
       "l": 3,
@@ -152,20 +152,20 @@
       "pts": 13
     },
     {
+      "team": "Auxerre",
+      "pj": 13,
+      "gf": 15,
+      "ga": 28,
+      "w": 3,
+      "d": 3,
+      "l": 7,
+      "pts": 12
+    },
+    {
       "team": "Troyes",
       "pj": 12,
       "gf": 11,
       "ga": 22,
-      "w": 3,
-      "d": 2,
-      "l": 7,
-      "pts": 11
-    },
-    {
-      "team": "Auxerre",
-      "pj": 12,
-      "gf": 14,
-      "ga": 27,
       "w": 3,
       "d": 2,
       "l": 7,
@@ -1314,6 +1314,14 @@
       "hg": 0,
       "ag": 2,
       "matchday": 13
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Lille",
+      "away": "Auxerre",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 13
     }
   ],
   "fixtures": [
@@ -1343,13 +1351,6 @@
       "time": "02:45 PM",
       "home": "Paris FC",
       "away": "Le Mans",
-      "matchday": 13
-    },
-    {
-      "date": "2026-12-05",
-      "time": "11:15 AM",
-      "home": "Lille",
-      "away": "Auxerre",
       "matchday": 13
     },
     {
