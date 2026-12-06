@@ -4,22 +4,22 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-06T03:40:02.339148+00:00",
+    "last_updated": "2026-12-06T19:06:35.669081+00:00",
     "avg_goals": 1.3,
-    "total_matches": 142,
-    "total_goals": 432,
-    "avg_real": 1.521
+    "total_matches": 145,
+    "total_goals": 444,
+    "avg_real": 1.531
   },
   "standings": [
     {
       "team": "Lazio",
-      "pj": 13,
-      "gf": 30,
-      "ga": 10,
+      "pj": 14,
+      "gf": 32,
+      "ga": 12,
       "w": 11,
-      "d": 2,
+      "d": 3,
       "l": 0,
-      "pts": 35
+      "pts": 36
     },
     {
       "team": "Roma",
@@ -72,6 +72,16 @@
       "pts": 24
     },
     {
+      "team": "Juventus",
+      "pj": 14,
+      "gf": 23,
+      "ga": 15,
+      "w": 7,
+      "d": 3,
+      "l": 4,
+      "pts": 24
+    },
+    {
       "team": "Bologna",
       "pj": 14,
       "gf": 18,
@@ -80,16 +90,6 @@
       "d": 4,
       "l": 4,
       "pts": 22
-    },
-    {
-      "team": "Juventus",
-      "pj": 13,
-      "gf": 19,
-      "ga": 15,
-      "w": 6,
-      "d": 3,
-      "l": 4,
-      "pts": 21
     },
     {
       "team": "Napoli",
@@ -103,23 +103,23 @@
     },
     {
       "team": "Atalanta",
-      "pj": 13,
-      "gf": 23,
-      "ga": 25,
+      "pj": 14,
+      "gf": 25,
+      "ga": 27,
       "w": 5,
-      "d": 3,
+      "d": 4,
       "l": 5,
-      "pts": 18
+      "pts": 19
     },
     {
       "team": "Genoa",
-      "pj": 13,
-      "gf": 13,
-      "ga": 20,
+      "pj": 14,
+      "gf": 15,
+      "ga": 22,
       "w": 5,
-      "d": 1,
+      "d": 2,
       "l": 7,
-      "pts": 16
+      "pts": 17
     },
     {
       "team": "Cagliari",
@@ -133,13 +133,13 @@
     },
     {
       "team": "Torino",
-      "pj": 13,
-      "gf": 16,
-      "ga": 20,
+      "pj": 14,
+      "gf": 18,
+      "ga": 22,
       "w": 4,
-      "d": 2,
+      "d": 3,
       "l": 7,
-      "pts": 14
+      "pts": 15
     },
     {
       "team": "Monza",
@@ -172,16 +172,6 @@
       "pts": 9
     },
     {
-      "team": "Udinese",
-      "pj": 13,
-      "gf": 14,
-      "ga": 26,
-      "w": 2,
-      "d": 3,
-      "l": 8,
-      "pts": 9
-    },
-    {
       "team": "Sassuolo",
       "pj": 13,
       "gf": 16,
@@ -189,6 +179,16 @@
       "w": 2,
       "d": 3,
       "l": 8,
+      "pts": 9
+    },
+    {
+      "team": "Udinese",
+      "pj": 14,
+      "gf": 14,
+      "ga": 30,
+      "w": 2,
+      "d": 3,
+      "l": 9,
       "pts": 9
     },
     {
@@ -1488,6 +1488,30 @@
       "hg": 0,
       "ag": 1,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Genoa",
+      "away": "Torino",
+      "hg": 2,
+      "ag": 2,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "hg": 2,
+      "ag": 2,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Juventus",
+      "away": "Udinese",
+      "hg": 4,
+      "ag": 0,
+      "matchday": 14
     }
   ],
   "fixtures": [
@@ -1496,27 +1520,6 @@
       "time": "02:45 PM",
       "home": "AC Milan",
       "away": "Parma Calcio 1913",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-06",
-      "time": "06:30 AM",
-      "home": "Genoa",
-      "away": "Torino",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-06",
-      "time": "09:00 AM",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-06",
-      "time": "12:00 PM",
-      "home": "Juventus",
-      "away": "Udinese",
       "matchday": 14
     },
     {

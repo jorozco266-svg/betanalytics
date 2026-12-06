@@ -4,22 +4,22 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-06T03:40:00.579383+00:00",
+    "last_updated": "2026-12-06T19:06:34.487981+00:00",
     "avg_goals": 1.4,
-    "total_matches": 139,
-    "total_goals": 383,
-    "avg_real": 1.378
+    "total_matches": 142,
+    "total_goals": 390,
+    "avg_real": 1.373
   },
   "standings": [
     {
       "team": "Arsenal",
-      "pj": 13,
-      "gf": 20,
-      "ga": 10,
+      "pj": 14,
+      "gf": 21,
+      "ga": 11,
       "w": 9,
-      "d": 3,
+      "d": 4,
       "l": 1,
-      "pts": 30
+      "pts": 31
     },
     {
       "team": "Manchester City",
@@ -103,22 +103,22 @@
     },
     {
       "team": "Tottenham",
-      "pj": 13,
-      "gf": 15,
-      "ga": 12,
+      "pj": 14,
+      "gf": 16,
+      "ga": 13,
       "w": 5,
-      "d": 4,
+      "d": 5,
       "l": 4,
-      "pts": 19
+      "pts": 20
     },
     {
       "team": "Newcastle",
-      "pj": 13,
+      "pj": 14,
       "gf": 18,
-      "ga": 19,
+      "ga": 20,
       "w": 5,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "pts": 19
     },
     {
@@ -133,13 +133,13 @@
     },
     {
       "team": "Everton",
-      "pj": 13,
-      "gf": 14,
-      "ga": 17,
+      "pj": 14,
+      "gf": 16,
+      "ga": 19,
       "w": 4,
-      "d": 5,
+      "d": 6,
       "l": 4,
-      "pts": 17
+      "pts": 18
     },
     {
       "team": "Coventry City",
@@ -163,19 +163,29 @@
     },
     {
       "team": "Fulham",
-      "pj": 13,
-      "gf": 13,
-      "ga": 16,
+      "pj": 14,
+      "gf": 15,
+      "ga": 18,
       "w": 2,
-      "d": 6,
+      "d": 7,
       "l": 5,
-      "pts": 12
+      "pts": 13
     },
     {
       "team": "Ipswich Town",
       "pj": 14,
       "gf": 18,
       "ga": 28,
+      "w": 3,
+      "d": 3,
+      "l": 8,
+      "pts": 12
+    },
+    {
+      "team": "Sunderland",
+      "pj": 14,
+      "gf": 10,
+      "ga": 21,
       "w": 3,
       "d": 3,
       "l": 8,
@@ -190,16 +200,6 @@
       "d": 5,
       "l": 7,
       "pts": 11
-    },
-    {
-      "team": "Sunderland",
-      "pj": 13,
-      "gf": 9,
-      "ga": 21,
-      "w": 2,
-      "d": 3,
-      "l": 8,
-      "pts": 9
     },
     {
       "team": "Crystal Palace",
@@ -1344,30 +1344,33 @@
       "hg": 1,
       "ag": 1,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "hg": 0,
+      "ag": 1,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Everton",
+      "away": "Fulham",
+      "hg": 2,
+      "ag": 2,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 14
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-06",
-      "time": "09:00 AM",
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-06",
-      "time": "09:00 AM",
-      "home": "Everton",
-      "away": "Fulham",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-06",
-      "time": "11:30 AM",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "matchday": 14
-    },
     {
       "date": "2026-12-12",
       "time": "10:00 AM",
