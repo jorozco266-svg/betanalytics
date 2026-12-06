@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-05T19:09:01.619816+00:00",
+    "last_updated": "2026-12-06T03:40:00.579383+00:00",
     "avg_goals": 1.4,
-    "total_matches": 137,
-    "total_goals": 381,
-    "avg_real": 1.391
+    "total_matches": 139,
+    "total_goals": 383,
+    "avg_real": 1.378
   },
   "standings": [
     {
@@ -23,13 +23,13 @@
     },
     {
       "team": "Manchester City",
-      "pj": 13,
-      "gf": 26,
-      "ga": 16,
+      "pj": 14,
+      "gf": 27,
+      "ga": 17,
       "w": 8,
-      "d": 2,
+      "d": 3,
       "l": 3,
-      "pts": 26
+      "pts": 27
     },
     {
       "team": "Liverpool",
@@ -43,13 +43,13 @@
     },
     {
       "team": "Brighton",
-      "pj": 13,
+      "pj": 14,
       "gf": 26,
       "ga": 10,
       "w": 7,
-      "d": 2,
+      "d": 3,
       "l": 4,
-      "pts": 23
+      "pts": 24
     },
     {
       "team": "Leeds United",
@@ -60,6 +60,16 @@
       "d": 5,
       "l": 3,
       "pts": 23
+    },
+    {
+      "team": "Brentford",
+      "pj": 14,
+      "gf": 26,
+      "ga": 13,
+      "w": 5,
+      "d": 7,
+      "l": 2,
+      "pts": 22
     },
     {
       "team": "Chelsea",
@@ -80,16 +90,6 @@
       "d": 4,
       "l": 4,
       "pts": 22
-    },
-    {
-      "team": "Brentford",
-      "pj": 13,
-      "gf": 25,
-      "ga": 12,
-      "w": 5,
-      "d": 6,
-      "l": 2,
-      "pts": 21
     },
     {
       "team": "Hull City",
@@ -153,13 +153,13 @@
     },
     {
       "team": "Nottingham Forest",
-      "pj": 14,
+      "pj": 15,
       "gf": 13,
       "ga": 19,
       "w": 3,
-      "d": 4,
+      "d": 5,
       "l": 7,
-      "pts": 13
+      "pts": 14
     },
     {
       "team": "Fulham",
@@ -1328,16 +1328,25 @@
       "hg": 3,
       "ag": 1,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Nottingham Forest",
+      "away": "Brighton",
+      "hg": 0,
+      "ag": 0,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Brentford",
+      "away": "Manchester City",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 14
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-05",
-      "time": "03:00 PM",
-      "home": "Brentford",
-      "away": "Manchester City",
-      "matchday": 14
-    },
     {
       "date": "2026-12-06",
       "time": "09:00 AM",
