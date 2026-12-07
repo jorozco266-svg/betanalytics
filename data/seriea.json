@@ -4,11 +4,11 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-06T19:06:35.669081+00:00",
+    "last_updated": "2026-12-07T03:58:10.763635+00:00",
     "avg_goals": 1.3,
-    "total_matches": 145,
-    "total_goals": 444,
-    "avg_real": 1.531
+    "total_matches": 146,
+    "total_goals": 445,
+    "avg_real": 1.524
   },
   "standings": [
     {
@@ -19,6 +19,16 @@
       "w": 11,
       "d": 3,
       "l": 0,
+      "pts": 36
+    },
+    {
+      "team": "AC Milan",
+      "pj": 15,
+      "gf": 32,
+      "ga": 15,
+      "w": 11,
+      "d": 3,
+      "l": 1,
       "pts": 36
     },
     {
@@ -36,16 +46,6 @@
       "pj": 14,
       "gf": 40,
       "ga": 21,
-      "w": 10,
-      "d": 3,
-      "l": 1,
-      "pts": 33
-    },
-    {
-      "team": "AC Milan",
-      "pj": 14,
-      "gf": 31,
-      "ga": 15,
       "w": 10,
       "d": 3,
       "l": 1,
@@ -193,12 +193,12 @@
     },
     {
       "team": "Parma Calcio 1913",
-      "pj": 14,
+      "pj": 15,
       "gf": 10,
-      "ga": 26,
+      "ga": 27,
       "w": 2,
       "d": 2,
-      "l": 10,
+      "l": 11,
       "pts": 8
     },
     {
@@ -1512,16 +1512,17 @@
       "hg": 4,
       "ag": 0,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-06",
+      "home": "AC Milan",
+      "away": "Parma Calcio 1913",
+      "hg": 1,
+      "ag": 0,
+      "matchday": 14
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-06",
-      "time": "02:45 PM",
-      "home": "AC Milan",
-      "away": "Parma Calcio 1913",
-      "matchday": 14
-    },
     {
       "date": "2026-12-07",
       "time": "02:45 PM",
