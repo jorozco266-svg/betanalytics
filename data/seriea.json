@@ -4,11 +4,11 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-07T03:58:10.763635+00:00",
+    "last_updated": "2026-12-08T00:22:51.606710+00:00",
     "avg_goals": 1.3,
-    "total_matches": 146,
-    "total_goals": 445,
-    "avg_real": 1.524
+    "total_matches": 148,
+    "total_goals": 452,
+    "avg_real": 1.527
   },
   "standings": [
     {
@@ -123,12 +123,12 @@
     },
     {
       "team": "Cagliari",
-      "pj": 13,
-      "gf": 10,
-      "ga": 18,
+      "pj": 14,
+      "gf": 11,
+      "ga": 21,
       "w": 5,
       "d": 1,
-      "l": 7,
+      "l": 8,
       "pts": 16
     },
     {
@@ -163,22 +163,32 @@
     },
     {
       "team": "Fiorentina",
-      "pj": 13,
-      "gf": 17,
-      "ga": 29,
-      "w": 2,
+      "pj": 14,
+      "gf": 20,
+      "ga": 30,
+      "w": 3,
       "d": 3,
       "l": 8,
-      "pts": 9
+      "pts": 12
+    },
+    {
+      "team": "Venezia",
+      "pj": 14,
+      "gf": 10,
+      "ga": 26,
+      "w": 3,
+      "d": 1,
+      "l": 10,
+      "pts": 10
     },
     {
       "team": "Sassuolo",
-      "pj": 13,
-      "gf": 16,
-      "ga": 31,
+      "pj": 14,
+      "gf": 17,
+      "ga": 33,
       "w": 2,
       "d": 3,
-      "l": 8,
+      "l": 9,
       "pts": 9
     },
     {
@@ -200,16 +210,6 @@
       "d": 2,
       "l": 11,
       "pts": 8
-    },
-    {
-      "team": "Venezia",
-      "pj": 13,
-      "gf": 8,
-      "ga": 25,
-      "w": 2,
-      "d": 1,
-      "l": 10,
-      "pts": 7
     },
     {
       "team": "FC Internazionale Milano",
@@ -1520,23 +1520,25 @@
       "hg": 1,
       "ag": 0,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "hg": 3,
+      "ag": 1,
+      "matchday": 14
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-07",
-      "time": "02:45 PM",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-07",
-      "time": "12:30 PM",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "matchday": 14
-    },
     {
       "date": "2026-12-11",
       "time": "02:45 PM",
@@ -1606,6 +1608,20 @@
       "home": "Atalanta",
       "away": "Genoa",
       "matchday": 15
+    },
+    {
+      "date": "2026-12-18",
+      "time": "02:45 PM",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-18",
+      "time": "12:30 PM",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "matchday": 16
     }
   ],
   "hist_season": {
