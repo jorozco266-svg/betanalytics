@@ -4,7 +4,7 @@
     "league_key": "champions",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-11-29T03:27:03.668973+00:00",
+    "last_updated": "2026-12-08T22:15:59.593552+00:00",
     "avg_goals": 1.45,
     "total_matches": 279,
     "total_goals": 1000,
@@ -2787,69 +2787,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "FC Barcelona",
-      "away": "Manchester City FC",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "Aston Villa FC",
-      "away": "Paris Saint-Germain FC",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "FC Bayern München",
-      "away": "SK Slavia Praha",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "SSC Napoli",
-      "away": "Club Brugge KV",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "AS Roma",
-      "away": "Sporting Clube de Portugal",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "Manchester United FC",
-      "away": "RB Leipzig",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "03:00 PM",
-      "home": "PAE AEK",
-      "away": "Galatasaray SK",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "12:45 PM",
-      "home": "Villarreal CF",
-      "away": "Sabah FK",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-08",
-      "time": "12:45 PM",
-      "home": "Viking FK",
-      "away": "Feyenoord Rotterdam",
-      "matchday": 6
-    },
     {
       "date": "2026-12-09",
       "time": "03:00 PM",
