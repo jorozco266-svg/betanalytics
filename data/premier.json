@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-06T19:06:34.487981+00:00",
+    "last_updated": "2026-12-09T07:25:59.663181+00:00",
     "avg_goals": 1.4,
     "total_matches": 142,
     "total_goals": 390,
@@ -1440,6 +1440,41 @@
       "home": "Hull City",
       "away": "Tottenham",
       "matchday": 15
+    },
+    {
+      "date": "2026-12-19",
+      "time": "07:30 AM",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "time": "12:30 PM",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "matchday": 16
     }
   ],
   "hist_season": {

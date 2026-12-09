@@ -4,22 +4,22 @@
     "league_key": "champions",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-08T22:15:59.593552+00:00",
+    "last_updated": "2026-12-09T07:26:03.647955+00:00",
     "avg_goals": 1.45,
-    "total_matches": 279,
-    "total_goals": 1000,
-    "avg_real": 1.792
+    "total_matches": 288,
+    "total_goals": 1035,
+    "avg_real": 1.797
   },
   "standings": [
     {
       "team": "Paris Saint-Germain FC",
-      "pj": 22,
-      "gf": 71,
-      "ga": 33,
+      "pj": 23,
+      "gf": 72,
+      "ga": 34,
       "w": 15,
-      "d": 5,
+      "d": 6,
       "l": 2,
-      "pts": 50
+      "pts": 51
     },
     {
       "team": "Arsenal FC",
@@ -33,12 +33,12 @@
     },
     {
       "team": "FC Bayern München",
-      "pj": 19,
-      "gf": 56,
-      "ga": 27,
+      "pj": 20,
+      "gf": 59,
+      "ga": 32,
       "w": 13,
       "d": 3,
-      "l": 3,
+      "l": 4,
       "pts": 42
     },
     {
@@ -53,13 +53,13 @@
     },
     {
       "team": "FC Barcelona",
-      "pj": 17,
-      "gf": 50,
-      "ga": 27,
-      "w": 11,
+      "pj": 18,
+      "gf": 52,
+      "ga": 28,
+      "w": 12,
       "d": 2,
       "l": 4,
-      "pts": 35
+      "pts": 38
     },
     {
       "team": "Liverpool FC",
@@ -72,6 +72,16 @@
       "pts": 33
     },
     {
+      "team": "Sporting Clube de Portugal",
+      "pj": 18,
+      "gf": 32,
+      "ga": 21,
+      "w": 9,
+      "d": 4,
+      "l": 5,
+      "pts": 31
+    },
+    {
       "team": "Club Atlético de Madrid",
       "pj": 21,
       "gf": 41,
@@ -82,34 +92,24 @@
       "pts": 31
     },
     {
-      "team": "Sporting Clube de Portugal",
-      "pj": 17,
-      "gf": 32,
-      "ga": 21,
-      "w": 9,
-      "d": 3,
-      "l": 5,
-      "pts": 30
-    },
-    {
       "team": "Manchester City FC",
-      "pj": 15,
-      "gf": 30,
-      "ga": 23,
+      "pj": 16,
+      "gf": 31,
+      "ga": 25,
       "w": 8,
       "d": 2,
-      "l": 5,
+      "l": 6,
       "pts": 26
     },
     {
       "team": "Galatasaray SK",
-      "pj": 17,
-      "gf": 26,
-      "ga": 29,
+      "pj": 18,
+      "gf": 29,
+      "ga": 32,
       "w": 8,
-      "d": 1,
+      "d": 2,
       "l": 8,
-      "pts": 25
+      "pts": 26
     },
     {
       "team": "FK Bodø/Glimt",
@@ -163,12 +163,12 @@
     },
     {
       "team": "Club Brugge KV",
-      "pj": 15,
-      "gf": 30,
-      "ga": 34,
+      "pj": 16,
+      "gf": 31,
+      "ga": 36,
       "w": 6,
       "d": 2,
-      "l": 7,
+      "l": 8,
       "pts": 20
     },
     {
@@ -212,6 +212,16 @@
       "pts": 16
     },
     {
+      "team": "SSC Napoli",
+      "pj": 14,
+      "gf": 19,
+      "ga": 29,
+      "w": 4,
+      "d": 3,
+      "l": 7,
+      "pts": 15
+    },
+    {
       "team": "Como 1907",
       "pj": 5,
       "gf": 20,
@@ -252,16 +262,6 @@
       "pts": 12
     },
     {
-      "team": "SSC Napoli",
-      "pj": 13,
-      "gf": 17,
-      "ga": 28,
-      "w": 3,
-      "d": 3,
-      "l": 7,
-      "pts": 12
-    },
-    {
       "team": "AS Monaco FC",
       "pj": 10,
       "gf": 12,
@@ -270,6 +270,16 @@
       "d": 5,
       "l": 3,
       "pts": 11
+    },
+    {
+      "team": "Aston Villa FC",
+      "pj": 6,
+      "gf": 13,
+      "ga": 8,
+      "w": 3,
+      "d": 1,
+      "l": 2,
+      "pts": 10
     },
     {
       "team": "Qarabağ Ağdam FK",
@@ -282,14 +292,14 @@
       "pts": 10
     },
     {
-      "team": "Aston Villa FC",
-      "pj": 5,
-      "gf": 12,
-      "ga": 7,
+      "team": "Villarreal CF",
+      "pj": 14,
+      "gf": 18,
+      "ga": 34,
       "w": 3,
-      "d": 0,
-      "l": 2,
-      "pts": 9
+      "d": 1,
+      "l": 10,
+      "pts": 10
     },
     {
       "team": "Olympique de Marseille",
@@ -332,6 +342,16 @@
       "pts": 9
     },
     {
+      "team": "Manchester United FC",
+      "pj": 6,
+      "gf": 11,
+      "ga": 11,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "pts": 8
+    },
+    {
       "team": "Fenerbahçe SK",
       "pj": 5,
       "gf": 7,
@@ -372,24 +392,44 @@
       "pts": 7
     },
     {
-      "team": "Manchester United FC",
-      "pj": 5,
-      "gf": 10,
-      "ga": 10,
+      "team": "Viking FK",
+      "pj": 6,
+      "gf": 12,
+      "ga": 14,
       "w": 2,
       "d": 1,
-      "l": 2,
+      "l": 3,
       "pts": 7
     },
     {
-      "team": "Villarreal CF",
-      "pj": 13,
-      "gf": 14,
-      "ga": 32,
+      "team": "RB Leipzig",
+      "pj": 6,
+      "gf": 9,
+      "ga": 13,
       "w": 2,
       "d": 1,
-      "l": 10,
+      "l": 3,
       "pts": 7
+    },
+    {
+      "team": "SK Slavia Praha",
+      "pj": 14,
+      "gf": 15,
+      "ga": 32,
+      "w": 1,
+      "d": 4,
+      "l": 9,
+      "pts": 7
+    },
+    {
+      "team": "AS Roma",
+      "pj": 6,
+      "gf": 12,
+      "ga": 10,
+      "w": 1,
+      "d": 3,
+      "l": 2,
+      "pts": 6
     },
     {
       "team": "LASK Linz",
@@ -412,16 +452,6 @@
       "pts": 6
     },
     {
-      "team": "RB Leipzig",
-      "pj": 5,
-      "gf": 8,
-      "ga": 12,
-      "w": 2,
-      "d": 0,
-      "l": 3,
-      "pts": 6
-    },
-    {
       "team": "AFC Ajax",
       "pj": 8,
       "gf": 8,
@@ -432,30 +462,10 @@
       "pts": 6
     },
     {
-      "team": "AS Roma",
-      "pj": 5,
-      "gf": 12,
-      "ga": 10,
-      "w": 1,
-      "d": 2,
-      "l": 2,
-      "pts": 5
-    },
-    {
       "team": "FK Shakhtar Donetsk",
       "pj": 5,
       "gf": 4,
       "ga": 5,
-      "w": 1,
-      "d": 1,
-      "l": 3,
-      "pts": 4
-    },
-    {
-      "team": "Viking FK",
-      "pj": 5,
-      "gf": 9,
-      "ga": 12,
       "w": 1,
       "d": 1,
       "l": 3,
@@ -472,6 +482,16 @@
       "pts": 4
     },
     {
+      "team": "PAE AEK",
+      "pj": 6,
+      "gf": 8,
+      "ga": 15,
+      "w": 1,
+      "d": 1,
+      "l": 4,
+      "pts": 4
+    },
+    {
       "team": "Eintracht Frankfurt",
       "pj": 8,
       "gf": 10,
@@ -482,43 +502,23 @@
       "pts": 4
     },
     {
-      "team": "SK Slavia Praha",
-      "pj": 13,
-      "gf": 10,
-      "ga": 29,
-      "w": 0,
-      "d": 4,
-      "l": 9,
-      "pts": 4
-    },
-    {
-      "team": "PAE AEK",
-      "pj": 5,
-      "gf": 5,
-      "ga": 12,
-      "w": 1,
-      "d": 0,
-      "l": 4,
-      "pts": 3
-    },
-    {
       "team": "Feyenoord Rotterdam",
-      "pj": 5,
-      "gf": 4,
-      "ga": 12,
+      "pj": 6,
+      "gf": 6,
+      "ga": 15,
       "w": 1,
       "d": 0,
-      "l": 4,
+      "l": 5,
       "pts": 3
     },
     {
       "team": "Sabah FK",
-      "pj": 5,
-      "gf": 5,
-      "ga": 14,
+      "pj": 6,
+      "gf": 7,
+      "ga": 18,
       "w": 1,
       "d": 0,
-      "l": 4,
+      "l": 5,
       "pts": 3
     },
     {
@@ -2784,6 +2784,78 @@
       "hg": 0,
       "ag": 1,
       "matchday": 5
+    },
+    {
+      "date": "2026-12-08",
+      "home": "Villarreal CF",
+      "away": "Sabah FK",
+      "hg": 4,
+      "ag": 2,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "hg": 3,
+      "ag": 2,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "FC Barcelona",
+      "away": "Manchester City FC",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "Aston Villa FC",
+      "away": "Paris Saint-Germain FC",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "FC Bayern München",
+      "away": "SK Slavia Praha",
+      "hg": 3,
+      "ag": 5,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "AS Roma",
+      "away": "Sporting Clube de Portugal",
+      "hg": 0,
+      "ag": 0,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "Manchester United FC",
+      "away": "RB Leipzig",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-08",
+      "home": "PAE AEK",
+      "away": "Galatasaray SK",
+      "hg": 3,
+      "ag": 3,
+      "matchday": 6
     }
   ],
   "fixtures": [
