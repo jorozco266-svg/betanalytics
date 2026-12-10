@@ -4,11 +4,11 @@
     "league_key": "champions",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-09T07:26:03.647955+00:00",
+    "last_updated": "2026-12-10T01:20:59.984358+00:00",
     "avg_goals": 1.45,
-    "total_matches": 288,
-    "total_goals": 1035,
-    "avg_real": 1.797
+    "total_matches": 297,
+    "total_goals": 1061,
+    "avg_real": 1.786
   },
   "standings": [
     {
@@ -23,13 +23,23 @@
     },
     {
       "team": "Arsenal FC",
-      "pj": 20,
-      "gf": 42,
-      "ga": 15,
+      "pj": 21,
+      "gf": 44,
+      "ga": 19,
       "w": 14,
       "d": 5,
-      "l": 1,
+      "l": 2,
       "pts": 47
+    },
+    {
+      "team": "Real Madrid CF",
+      "pj": 20,
+      "gf": 55,
+      "ga": 30,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "pts": 45
     },
     {
       "team": "FC Bayern München",
@@ -39,16 +49,6 @@
       "w": 13,
       "d": 3,
       "l": 4,
-      "pts": 42
-    },
-    {
-      "team": "Real Madrid CF",
-      "pj": 19,
-      "gf": 51,
-      "ga": 28,
-      "w": 14,
-      "d": 0,
-      "l": 5,
       "pts": 42
     },
     {
@@ -63,13 +63,23 @@
     },
     {
       "team": "Liverpool FC",
-      "pj": 17,
-      "gf": 41,
-      "ga": 23,
+      "pj": 18,
+      "gf": 42,
+      "ga": 25,
       "w": 11,
       "d": 0,
-      "l": 6,
+      "l": 7,
       "pts": 33
+    },
+    {
+      "team": "Club Atlético de Madrid",
+      "pj": 22,
+      "gf": 42,
+      "ga": 34,
+      "w": 9,
+      "d": 5,
+      "l": 8,
+      "pts": 32
     },
     {
       "team": "Sporting Clube de Portugal",
@@ -82,14 +92,14 @@
       "pts": 31
     },
     {
-      "team": "Club Atlético de Madrid",
-      "pj": 21,
-      "gf": 41,
-      "ga": 33,
-      "w": 9,
-      "d": 4,
-      "l": 8,
-      "pts": 31
+      "team": "Borussia Dortmund",
+      "pj": 16,
+      "gf": 32,
+      "ga": 28,
+      "w": 8,
+      "d": 3,
+      "l": 5,
+      "pts": 27
     },
     {
       "team": "Manchester City FC",
@@ -113,32 +123,22 @@
     },
     {
       "team": "FK Bodø/Glimt",
-      "pj": 17,
+      "pj": 18,
       "gf": 27,
-      "ga": 31,
+      "ga": 35,
       "w": 7,
       "d": 4,
-      "l": 6,
+      "l": 7,
       "pts": 25
     },
     {
       "team": "FC Internazionale Milano",
-      "pj": 15,
-      "gf": 27,
-      "ga": 18,
+      "pj": 16,
+      "gf": 28,
+      "ga": 20,
       "w": 8,
       "d": 0,
-      "l": 7,
-      "pts": 24
-    },
-    {
-      "team": "Borussia Dortmund",
-      "pj": 15,
-      "gf": 30,
-      "ga": 27,
-      "w": 7,
-      "d": 3,
-      "l": 5,
+      "l": 8,
       "pts": 24
     },
     {
@@ -223,33 +223,33 @@
     },
     {
       "team": "Como 1907",
-      "pj": 5,
+      "pj": 6,
       "gf": 20,
       "ga": 6,
       "w": 4,
-      "d": 0,
+      "d": 1,
       "l": 1,
-      "pts": 12
+      "pts": 13
     },
     {
       "team": "Real Betis Balompié",
-      "pj": 5,
+      "pj": 6,
       "gf": 10,
       "ga": 6,
       "w": 4,
-      "d": 0,
+      "d": 1,
       "l": 1,
-      "pts": 12
+      "pts": 13
     },
     {
       "team": "PSV",
-      "pj": 13,
-      "gf": 20,
-      "ga": 25,
+      "pj": 14,
+      "gf": 21,
+      "ga": 26,
       "w": 3,
-      "d": 3,
+      "d": 4,
       "l": 7,
-      "pts": 12
+      "pts": 13
     },
     {
       "team": "PAE Olympiakos SFP",
@@ -302,6 +302,16 @@
       "pts": 10
     },
     {
+      "team": "FC Porto",
+      "pj": 6,
+      "gf": 9,
+      "ga": 8,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "pts": 9
+    },
+    {
       "team": "Olympique de Marseille",
       "pj": 8,
       "gf": 11,
@@ -332,6 +342,16 @@
       "pts": 9
     },
     {
+      "team": "Fenerbahçe SK",
+      "pj": 6,
+      "gf": 9,
+      "ga": 13,
+      "w": 2,
+      "d": 3,
+      "l": 1,
+      "pts": 9
+    },
+    {
       "team": "Royale Union Saint-Gilloise",
       "pj": 8,
       "gf": 8,
@@ -349,16 +369,6 @@
       "w": 2,
       "d": 2,
       "l": 2,
-      "pts": 8
-    },
-    {
-      "team": "Fenerbahçe SK",
-      "pj": 5,
-      "gf": 7,
-      "ga": 11,
-      "w": 2,
-      "d": 2,
-      "l": 1,
       "pts": 8
     },
     {
@@ -382,13 +392,33 @@
       "pts": 8
     },
     {
-      "team": "VfB Stuttgart",
-      "pj": 5,
+      "team": "FK Shakhtar Donetsk",
+      "pj": 6,
       "gf": 7,
-      "ga": 6,
+      "ga": 5,
       "w": 2,
       "d": 1,
-      "l": 2,
+      "l": 3,
+      "pts": 7
+    },
+    {
+      "team": "LASK Linz",
+      "pj": 6,
+      "gf": 12,
+      "ga": 12,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "pts": 7
+    },
+    {
+      "team": "VfB Stuttgart",
+      "pj": 6,
+      "gf": 7,
+      "ga": 7,
+      "w": 2,
+      "d": 1,
+      "l": 3,
       "pts": 7
     },
     {
@@ -406,6 +436,16 @@
       "pj": 6,
       "gf": 9,
       "ga": 13,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "pts": 7
+    },
+    {
+      "team": "Lille OSC",
+      "pj": 6,
+      "gf": 7,
+      "ga": 11,
       "w": 2,
       "d": 1,
       "l": 3,
@@ -432,23 +472,13 @@
       "pts": 6
     },
     {
-      "team": "LASK Linz",
-      "pj": 5,
-      "gf": 10,
-      "ga": 10,
+      "team": "Racing Club de Lens",
+      "pj": 6,
+      "gf": 9,
+      "ga": 19,
       "w": 2,
       "d": 0,
-      "l": 3,
-      "pts": 6
-    },
-    {
-      "team": "FC Porto",
-      "pj": 5,
-      "gf": 7,
-      "ga": 7,
-      "w": 2,
-      "d": 0,
-      "l": 3,
+      "l": 4,
       "pts": 6
     },
     {
@@ -460,26 +490,6 @@
       "d": 0,
       "l": 6,
       "pts": 6
-    },
-    {
-      "team": "FK Shakhtar Donetsk",
-      "pj": 5,
-      "gf": 4,
-      "ga": 5,
-      "w": 1,
-      "d": 1,
-      "l": 3,
-      "pts": 4
-    },
-    {
-      "team": "Lille OSC",
-      "pj": 5,
-      "gf": 6,
-      "ga": 11,
-      "w": 1,
-      "d": 1,
-      "l": 3,
-      "pts": 4
     },
     {
       "team": "PAE AEK",
@@ -522,16 +532,6 @@
       "pts": 3
     },
     {
-      "team": "Racing Club de Lens",
-      "pj": 5,
-      "gf": 5,
-      "ga": 19,
-      "w": 1,
-      "d": 0,
-      "l": 4,
-      "pts": 3
-    },
-    {
       "team": "FK Kairat",
       "pj": 8,
       "gf": 7,
@@ -543,12 +543,12 @@
     },
     {
       "team": "ŠK Slovan Bratislava",
-      "pj": 5,
+      "pj": 6,
       "gf": 1,
-      "ga": 19,
+      "ga": 22,
       "w": 0,
       "d": 0,
-      "l": 5,
+      "l": 6,
       "pts": 0
     }
   ],
@@ -2856,71 +2856,79 @@
       "hg": 3,
       "ag": 3,
       "matchday": 6
-    }
-  ],
-  "fixtures": [
-    {
-      "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "Arsenal FC",
-      "away": "Real Madrid CF",
-      "matchday": 6
     },
     {
       "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "Borussia Dortmund",
-      "away": "FC Internazionale Milano",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "PSV",
-      "away": "Club Atlético de Madrid",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "Liverpool FC",
-      "away": "FC Porto",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "Racing Club de Lens",
-      "away": "FK Bodø/Glimt",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "LASK Linz",
-      "away": "Fenerbahçe SK",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-09",
-      "time": "03:00 PM",
-      "home": "VfB Stuttgart",
-      "away": "Lille OSC",
-      "matchday": 6
-    },
-    {
-      "date": "2026-12-09",
-      "time": "12:45 PM",
       "home": "Real Betis Balompié",
       "away": "Como 1907",
+      "hg": 0,
+      "ag": 0,
       "matchday": 6
     },
     {
       "date": "2026-12-09",
-      "time": "12:45 PM",
       "home": "ŠK Slovan Bratislava",
       "away": "FK Shakhtar Donetsk",
+      "hg": 0,
+      "ag": 3,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "Arsenal FC",
+      "away": "Real Madrid CF",
+      "hg": 2,
+      "ag": 4,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "Borussia Dortmund",
+      "away": "FC Internazionale Milano",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "PSV",
+      "away": "Club Atlético de Madrid",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "Liverpool FC",
+      "away": "FC Porto",
+      "hg": 1,
+      "ag": 2,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "Racing Club de Lens",
+      "away": "FK Bodø/Glimt",
+      "hg": 4,
+      "ag": 0,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "LASK Linz",
+      "away": "Fenerbahçe SK",
+      "hg": 2,
+      "ag": 2,
+      "matchday": 6
+    },
+    {
+      "date": "2026-12-09",
+      "home": "VfB Stuttgart",
+      "away": "Lille OSC",
+      "hg": 0,
+      "ag": 1,
       "matchday": 6
     }
-  ]
+  ],
+  "fixtures": []
 }

@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-09T07:25:59.663181+00:00",
+    "last_updated": "2026-12-10T01:20:57.569573+00:00",
     "avg_goals": 1.4,
     "total_matches": 142,
     "total_goals": 390,
@@ -1474,6 +1474,34 @@
       "time": "12:30 PM",
       "home": "Liverpool",
       "away": "Tottenham",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:00 AM",
+      "home": "Brighton",
+      "away": "Ipswich Town",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:00 AM",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:00 AM",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "time": "11:30 AM",
+      "home": "Arsenal",
+      "away": "Manchester United",
       "matchday": 16
     }
   ],
