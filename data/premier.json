@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-10T01:20:57.569573+00:00",
+    "last_updated": "2026-12-11T04:14:41.303974+00:00",
     "avg_goals": 1.4,
     "total_matches": 142,
     "total_goals": 390,
@@ -1502,6 +1502,13 @@
       "time": "11:30 AM",
       "home": "Arsenal",
       "away": "Manchester United",
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-21",
+      "time": "03:00 PM",
+      "home": "Chelsea",
+      "away": "Aston Villa",
       "matchday": 16
     }
   ],
