@@ -4,20 +4,20 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-11-23T22:29:16.332704+00:00",
+    "last_updated": "2026-12-12T03:59:50.337926+00:00",
     "avg_goals": 1.72,
-    "total_matches": 77,
-    "total_goals": 268,
-    "avg_real": 1.74
+    "total_matches": 78,
+    "total_goals": 273,
+    "avg_real": 1.75
   },
   "standings": [
     {
       "team": "Bayern Munich",
-      "gf": 37,
+      "gf": 42,
       "ga": 9,
-      "pj": 11,
-      "pts": 33,
-      "w": 11,
+      "pj": 12,
+      "pts": 36,
+      "w": 12,
       "d": 0,
       "l": 0
     },
@@ -134,12 +134,12 @@
     {
       "team": "1. FC Nürnberg",
       "gf": 16,
-      "ga": 25,
-      "pj": 11,
+      "ga": 30,
+      "pj": 12,
       "pts": 8,
       "w": 2,
       "d": 2,
-      "l": 7
+      "l": 8
     },
     {
       "team": "Mainz 05",

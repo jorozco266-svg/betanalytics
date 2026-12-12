@@ -4,7 +4,7 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-07T03:58:11.955519+00:00",
+    "last_updated": "2026-12-12T03:59:45.962894+00:00",
     "avg_goals": 1.35,
     "total_matches": 127,
     "total_goals": 374,
@@ -1381,13 +1381,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-11",
-      "time": "02:45 PM",
-      "home": "Auxerre",
-      "away": "Toulouse",
-      "matchday": 14
-    },
     {
       "date": "2026-12-12",
       "time": "02:45 PM",
