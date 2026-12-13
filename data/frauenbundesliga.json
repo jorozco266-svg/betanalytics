@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-12T03:59:50.337926+00:00",
+    "last_updated": "2026-12-13T02:37:51.763559+00:00",
     "avg_goals": 1.72,
-    "total_matches": 78,
-    "total_goals": 273,
-    "avg_real": 1.75
+    "total_matches": 80,
+    "total_goals": 281,
+    "avg_real": 1.756
   },
   "standings": [
     {
@@ -33,11 +33,11 @@
     },
     {
       "team": "Eintracht Frankfurt",
-      "gf": 23,
-      "ga": 11,
-      "pj": 11,
-      "pts": 23,
-      "w": 7,
+      "gf": 25,
+      "ga": 12,
+      "pj": 12,
+      "pts": 26,
+      "w": 8,
       "d": 2,
       "l": 2
     },
@@ -53,13 +53,13 @@
     },
     {
       "team": "Werder Bremen",
-      "gf": 22,
-      "ga": 16,
-      "pj": 11,
+      "gf": 23,
+      "ga": 18,
+      "pj": 12,
       "pts": 20,
       "w": 6,
       "d": 2,
-      "l": 3
+      "l": 4
     },
     {
       "team": "1. FC Köln",
@@ -73,11 +73,11 @@
     },
     {
       "team": "TSG Hoffenheim",
-      "gf": 13,
+      "gf": 18,
       "ga": 17,
-      "pj": 11,
-      "pts": 13,
-      "w": 4,
+      "pj": 12,
+      "pts": 16,
+      "w": 5,
       "d": 1,
       "l": 6
     },
@@ -124,12 +124,12 @@
     {
       "team": "Hamburger SV",
       "gf": 20,
-      "ga": 20,
-      "pj": 11,
+      "ga": 25,
+      "pj": 12,
       "pts": 9,
       "w": 2,
       "d": 3,
-      "l": 6
+      "l": 7
     },
     {
       "team": "1. FC Nürnberg",

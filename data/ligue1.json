@@ -4,31 +4,31 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-12T03:59:45.962894+00:00",
+    "last_updated": "2026-12-13T02:37:48.213932+00:00",
     "avg_goals": 1.35,
-    "total_matches": 127,
-    "total_goals": 374,
-    "avg_real": 1.472
+    "total_matches": 133,
+    "total_goals": 385,
+    "avg_real": 1.447
   },
   "standings": [
     {
       "team": "Paris Saint-Germain",
-      "pj": 13,
-      "gf": 29,
+      "pj": 14,
+      "gf": 31,
       "ga": 12,
-      "w": 10,
+      "w": 11,
       "d": 2,
       "l": 1,
-      "pts": 32
+      "pts": 35
     },
     {
       "team": "Paris FC",
-      "pj": 14,
+      "pj": 15,
       "gf": 21,
-      "ga": 11,
+      "ga": 13,
       "w": 7,
       "d": 4,
-      "l": 3,
+      "l": 4,
       "pts": 25
     },
     {
@@ -73,22 +73,32 @@
     },
     {
       "team": "Brest",
-      "pj": 13,
+      "pj": 14,
       "gf": 23,
-      "ga": 16,
+      "ga": 17,
       "w": 6,
       "d": 3,
-      "l": 4,
+      "l": 5,
       "pts": 21
     },
     {
-      "team": "Nice",
-      "pj": 13,
-      "gf": 21,
-      "ga": 17,
+      "team": "Lens",
+      "pj": 14,
+      "gf": 25,
+      "ga": 20,
       "w": 6,
       "d": 2,
-      "l": 5,
+      "l": 6,
+      "pts": 20
+    },
+    {
+      "team": "Nice",
+      "pj": 14,
+      "gf": 22,
+      "ga": 19,
+      "w": 6,
+      "d": 2,
+      "l": 6,
       "pts": 20
     },
     {
@@ -112,84 +122,74 @@
       "pts": 19
     },
     {
-      "team": "Lens",
-      "pj": 13,
-      "gf": 23,
-      "ga": 19,
-      "w": 5,
-      "d": 2,
-      "l": 6,
-      "pts": 17
-    },
-    {
       "team": "Toulouse",
-      "pj": 13,
-      "gf": 19,
-      "ga": 19,
+      "pj": 14,
+      "gf": 20,
+      "ga": 20,
       "w": 4,
-      "d": 5,
+      "d": 6,
       "l": 4,
-      "pts": 17
+      "pts": 18
     },
     {
       "team": "Le Mans",
-      "pj": 13,
+      "pj": 14,
       "gf": 17,
-      "ga": 22,
+      "ga": 24,
       "w": 3,
       "d": 6,
-      "l": 4,
+      "l": 5,
       "pts": 15
     },
     {
+      "team": "Troyes",
+      "pj": 14,
+      "gf": 13,
+      "ga": 24,
+      "w": 4,
+      "d": 2,
+      "l": 8,
+      "pts": 14
+    },
+    {
       "team": "Strasbourg",
-      "pj": 13,
+      "pj": 14,
       "gf": 21,
-      "ga": 26,
+      "ga": 27,
       "w": 4,
       "d": 1,
-      "l": 8,
+      "l": 9,
       "pts": 13
     },
     {
       "team": "Auxerre",
-      "pj": 13,
-      "gf": 15,
-      "ga": 28,
+      "pj": 14,
+      "gf": 16,
+      "ga": 29,
       "w": 3,
-      "d": 3,
+      "d": 4,
       "l": 7,
-      "pts": 12
-    },
-    {
-      "team": "Troyes",
-      "pj": 13,
-      "gf": 12,
-      "ga": 24,
-      "w": 3,
-      "d": 2,
-      "l": 8,
-      "pts": 11
+      "pts": 13
     },
     {
       "team": "Angers",
-      "pj": 13,
-      "gf": 12,
+      "pj": 14,
+      "gf": 13,
       "ga": 30,
-      "w": 2,
+      "w": 3,
       "d": 2,
       "l": 9,
-      "pts": 8
+      "pts": 11
     },
     {
       "team": "Le Havre",
-      "pj": 13,
-      "gf": 12,
+      "pj": 14,
+      "gf": 14,
       "ga": 28,
-      "w": 1,
+      "w": 2,
       "d": 2,
       "l": 10,
-      "pts": 5
+      "pts": 8
     },
     {
       "team": "Olympique de Marseille",
@@ -1378,44 +1378,57 @@
       "hg": 1,
       "ag": 0,
       "matchday": 13
+    },
+    {
+      "date": "2026-12-11",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Paris Saint-Germain",
+      "away": "Paris FC",
+      "hg": 2,
+      "ag": 0,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Nice",
+      "away": "Lens",
+      "hg": 1,
+      "ag": 2,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "hg": 1,
+      "ag": 0,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Brest",
+      "away": "Troyes",
+      "hg": 0,
+      "ag": 1,
+      "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "hg": 2,
+      "ag": 0,
+      "matchday": 14
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-12",
-      "time": "02:45 PM",
-      "home": "Nice",
-      "away": "Lens",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-12",
-      "time": "02:45 PM",
-      "home": "Angers",
-      "away": "Strasbourg",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-12",
-      "time": "02:45 PM",
-      "home": "Brest",
-      "away": "Troyes",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-12",
-      "time": "02:45 PM",
-      "home": "Le Havre",
-      "away": "Le Mans",
-      "matchday": 14
-    },
-    {
-      "date": "2026-12-12",
-      "time": "11:15 AM",
-      "home": "Paris Saint-Germain",
-      "away": "Paris FC",
-      "matchday": 14
-    },
     {
       "date": "2026-12-13",
       "time": "02:45 PM",

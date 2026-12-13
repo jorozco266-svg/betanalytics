@@ -4,10 +4,10 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-11T04:14:41.303974+00:00",
+    "last_updated": "2026-12-13T02:37:46.455220+00:00",
     "avg_goals": 1.4,
-    "total_matches": 142,
-    "total_goals": 390,
+    "total_matches": 146,
+    "total_goals": 401,
     "avg_real": 1.373
   },
   "standings": [
@@ -23,22 +23,32 @@
     },
     {
       "team": "Manchester City",
-      "pj": 14,
-      "gf": 27,
-      "ga": 17,
+      "pj": 15,
+      "gf": 30,
+      "ga": 20,
       "w": 8,
-      "d": 3,
+      "d": 4,
       "l": 3,
-      "pts": 27
+      "pts": 28
     },
     {
       "team": "Liverpool",
-      "pj": 14,
+      "pj": 15,
       "gf": 21,
       "ga": 15,
       "w": 7,
-      "d": 4,
+      "d": 5,
       "l": 3,
+      "pts": 26
+    },
+    {
+      "team": "Brentford",
+      "pj": 15,
+      "gf": 28,
+      "ga": 13,
+      "w": 6,
+      "d": 7,
+      "l": 2,
       "pts": 25
     },
     {
@@ -53,33 +63,23 @@
     },
     {
       "team": "Leeds United",
-      "pj": 14,
+      "pj": 15,
       "gf": 19,
       "ga": 12,
       "w": 6,
-      "d": 5,
+      "d": 6,
       "l": 3,
-      "pts": 23
-    },
-    {
-      "team": "Brentford",
-      "pj": 14,
-      "gf": 26,
-      "ga": 13,
-      "w": 5,
-      "d": 7,
-      "l": 2,
-      "pts": 22
+      "pts": 24
     },
     {
       "team": "Chelsea",
-      "pj": 14,
-      "gf": 27,
-      "ga": 24,
+      "pj": 15,
+      "gf": 30,
+      "ga": 27,
       "w": 7,
-      "d": 1,
+      "d": 2,
       "l": 6,
-      "pts": 22
+      "pts": 23
     },
     {
       "team": "Bournemouth",
@@ -89,6 +89,16 @@
       "w": 6,
       "d": 4,
       "l": 4,
+      "pts": 22
+    },
+    {
+      "team": "Newcastle",
+      "pj": 15,
+      "gf": 21,
+      "ga": 20,
+      "w": 6,
+      "d": 4,
+      "l": 5,
       "pts": 22
     },
     {
@@ -110,16 +120,6 @@
       "d": 5,
       "l": 4,
       "pts": 20
-    },
-    {
-      "team": "Newcastle",
-      "pj": 14,
-      "gf": 18,
-      "ga": 20,
-      "w": 5,
-      "d": 4,
-      "l": 5,
-      "pts": 19
     },
     {
       "team": "Aston Villa",
@@ -163,23 +163,13 @@
     },
     {
       "team": "Fulham",
-      "pj": 14,
+      "pj": 15,
       "gf": 15,
-      "ga": 18,
+      "ga": 20,
       "w": 2,
       "d": 7,
-      "l": 5,
+      "l": 6,
       "pts": 13
-    },
-    {
-      "team": "Ipswich Town",
-      "pj": 14,
-      "gf": 18,
-      "ga": 28,
-      "w": 3,
-      "d": 3,
-      "l": 8,
-      "pts": 12
     },
     {
       "team": "Sunderland",
@@ -189,6 +179,16 @@
       "w": 3,
       "d": 3,
       "l": 8,
+      "pts": 12
+    },
+    {
+      "team": "Ipswich Town",
+      "pj": 15,
+      "gf": 18,
+      "ga": 31,
+      "w": 3,
+      "d": 3,
+      "l": 9,
       "pts": 12
     },
     {
@@ -1368,37 +1368,41 @@
       "hg": 1,
       "ag": 1,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Ipswich Town",
+      "away": "Newcastle",
+      "hg": 0,
+      "ag": 3,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "hg": 0,
+      "ag": 0,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Fulham",
+      "away": "Brentford",
+      "hg": 0,
+      "ag": 2,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "hg": 3,
+      "ag": 3,
+      "matchday": 15
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-12",
-      "time": "10:00 AM",
-      "home": "Ipswich Town",
-      "away": "Newcastle",
-      "matchday": 15
-    },
-    {
-      "date": "2026-12-12",
-      "time": "10:00 AM",
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "matchday": 15
-    },
-    {
-      "date": "2026-12-12",
-      "time": "10:00 AM",
-      "home": "Fulham",
-      "away": "Brentford",
-      "matchday": 15
-    },
-    {
-      "date": "2026-12-12",
-      "time": "12:30 PM",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "matchday": 15
-    },
     {
       "date": "2026-12-13",
       "time": "02:00 PM",

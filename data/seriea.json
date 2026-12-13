@@ -4,11 +4,11 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-12T03:59:45.022106+00:00",
+    "last_updated": "2026-12-13T02:37:47.443916+00:00",
     "avg_goals": 1.3,
-    "total_matches": 148,
-    "total_goals": 452,
-    "avg_real": 1.527
+    "total_matches": 152,
+    "total_goals": 461,
+    "avg_real": 1.516
   },
   "standings": [
     {
@@ -53,23 +53,23 @@
     },
     {
       "team": "Como",
-      "pj": 14,
-      "gf": 23,
-      "ga": 12,
-      "w": 9,
+      "pj": 15,
+      "gf": 25,
+      "ga": 13,
+      "w": 10,
       "d": 2,
       "l": 3,
-      "pts": 29
+      "pts": 32
     },
     {
       "team": "Frosinone",
-      "pj": 14,
-      "gf": 32,
-      "ga": 24,
-      "w": 7,
+      "pj": 15,
+      "gf": 35,
+      "ga": 26,
+      "w": 8,
       "d": 3,
       "l": 4,
-      "pts": 24
+      "pts": 27
     },
     {
       "team": "Juventus",
@@ -83,12 +83,12 @@
     },
     {
       "team": "Bologna",
-      "pj": 14,
-      "gf": 18,
-      "ga": 15,
+      "pj": 15,
+      "gf": 19,
+      "ga": 17,
       "w": 6,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "pts": 22
     },
     {
@@ -123,13 +123,13 @@
     },
     {
       "team": "Cagliari",
-      "pj": 14,
+      "pj": 15,
       "gf": 11,
       "ga": 21,
       "w": 5,
-      "d": 1,
+      "d": 2,
       "l": 8,
-      "pts": 16
+      "pts": 17
     },
     {
       "team": "Torino",
@@ -153,12 +153,12 @@
     },
     {
       "team": "Lecce",
-      "pj": 14,
+      "pj": 15,
       "gf": 14,
-      "ga": 27,
+      "ga": 28,
       "w": 4,
       "d": 1,
-      "l": 9,
+      "l": 10,
       "pts": 13
     },
     {
@@ -172,33 +172,33 @@
       "pts": 12
     },
     {
+      "team": "Sassuolo",
+      "pj": 15,
+      "gf": 18,
+      "ga": 33,
+      "w": 3,
+      "d": 3,
+      "l": 9,
+      "pts": 12
+    },
+    {
       "team": "Venezia",
-      "pj": 14,
+      "pj": 15,
       "gf": 10,
       "ga": 26,
       "w": 3,
-      "d": 1,
+      "d": 2,
       "l": 10,
-      "pts": 10
-    },
-    {
-      "team": "Sassuolo",
-      "pj": 14,
-      "gf": 17,
-      "ga": 33,
-      "w": 2,
-      "d": 3,
-      "l": 9,
-      "pts": 9
+      "pts": 11
     },
     {
       "team": "Udinese",
-      "pj": 14,
-      "gf": 14,
-      "ga": 30,
+      "pj": 15,
+      "gf": 16,
+      "ga": 33,
       "w": 2,
       "d": 3,
-      "l": 9,
+      "l": 10,
       "pts": 9
     },
     {
@@ -1536,30 +1536,41 @@
       "hg": 3,
       "ag": 1,
       "matchday": 14
+    },
+    {
+      "date": "2026-12-11",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "hg": 2,
+      "ag": 3,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "hg": 0,
+      "ag": 0,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "hg": 0,
+      "ag": 1,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Como",
+      "away": "Bologna",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 15
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-12",
-      "time": "02:45 PM",
-      "home": "Como",
-      "away": "Bologna",
-      "matchday": 15
-    },
-    {
-      "date": "2026-12-12",
-      "time": "09:00 AM",
-      "home": "Cagliari",
-      "away": "Venezia",
-      "matchday": 15
-    },
-    {
-      "date": "2026-12-12",
-      "time": "12:00 PM",
-      "home": "Lecce",
-      "away": "Sassuolo",
-      "matchday": 15
-    },
     {
       "date": "2026-12-13",
       "time": "02:45 PM",
