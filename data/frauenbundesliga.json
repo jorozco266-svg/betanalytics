@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-13T02:37:51.763559+00:00",
+    "last_updated": "2026-12-14T02:22:39.227508+00:00",
     "avg_goals": 1.72,
-    "total_matches": 80,
-    "total_goals": 281,
-    "avg_real": 1.756
+    "total_matches": 83,
+    "total_goals": 285,
+    "avg_real": 1.717
   },
   "standings": [
     {
@@ -23,11 +23,11 @@
     },
     {
       "team": "VfL Wolfsburg",
-      "gf": 32,
+      "gf": 34,
       "ga": 14,
-      "pj": 11,
-      "pts": 27,
-      "w": 9,
+      "pj": 12,
+      "pts": 30,
+      "w": 10,
       "d": 0,
       "l": 2
     },
@@ -84,41 +84,41 @@
     {
       "team": "SC Freiburg",
       "gf": 13,
-      "ga": 19,
-      "pj": 11,
+      "ga": 21,
+      "pj": 12,
       "pts": 13,
       "w": 4,
       "d": 1,
-      "l": 6
+      "l": 7
     },
     {
       "team": "Union Berlin",
       "gf": 15,
       "ga": 22,
-      "pj": 11,
-      "pts": 11,
+      "pj": 12,
+      "pts": 12,
       "w": 3,
-      "d": 2,
+      "d": 3,
       "l": 6
     },
     {
       "team": "VfB Stuttgart",
-      "gf": 13,
-      "ga": 26,
-      "pj": 11,
-      "pts": 11,
+      "gf": 14,
+      "ga": 27,
+      "pj": 12,
+      "pts": 12,
       "w": 3,
-      "d": 2,
+      "d": 3,
       "l": 6
     },
     {
       "team": "RB Leipzig",
-      "gf": 17,
-      "ga": 24,
-      "pj": 11,
-      "pts": 10,
+      "gf": 18,
+      "ga": 25,
+      "pj": 12,
+      "pts": 11,
       "w": 3,
-      "d": 1,
+      "d": 2,
       "l": 7
     },
     {
@@ -145,10 +145,10 @@
       "team": "Mainz 05",
       "gf": 7,
       "ga": 36,
-      "pj": 11,
-      "pts": 3,
+      "pj": 12,
+      "pts": 4,
       "w": 1,
-      "d": 0,
+      "d": 1,
       "l": 10
     }
   ],
