@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-14T02:22:39.227508+00:00",
+    "last_updated": "2026-12-15T08:22:43.917714+00:00",
     "avg_goals": 1.72,
-    "total_matches": 83,
-    "total_goals": 285,
-    "avg_real": 1.717
+    "total_matches": 84,
+    "total_goals": 287,
+    "avg_real": 1.708
   },
   "standings": [
     {
@@ -43,12 +43,12 @@
     },
     {
       "team": "Bayer Leverkusen",
-      "gf": 21,
-      "ga": 14,
-      "pj": 11,
-      "pts": 22,
+      "gf": 22,
+      "ga": 15,
+      "pj": 12,
+      "pts": 23,
       "w": 7,
-      "d": 1,
+      "d": 2,
       "l": 3
     },
     {
@@ -63,12 +63,12 @@
     },
     {
       "team": "1. FC Köln",
-      "gf": 19,
-      "ga": 15,
-      "pj": 11,
-      "pts": 19,
+      "gf": 20,
+      "ga": 16,
+      "pj": 12,
+      "pts": 20,
       "w": 6,
-      "d": 1,
+      "d": 2,
       "l": 4
     },
     {

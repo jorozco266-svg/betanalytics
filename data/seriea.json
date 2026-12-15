@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-14T02:22:32.566871+00:00",
+    "last_updated": "2026-12-15T08:22:38.640924+00:00",
     "avg_goals": 1.3,
     "total_matches": 156,
     "total_goals": 473,
@@ -1603,20 +1603,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-14",
-      "time": "02:45 PM",
-      "home": "Juventus",
-      "away": "Monza",
-      "matchday": 15
-    },
-    {
-      "date": "2026-12-14",
-      "time": "12:30 PM",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "matchday": 15
-    },
     {
       "date": "2026-12-18",
       "time": "02:45 PM",

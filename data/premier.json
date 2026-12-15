@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-14T02:22:31.112279+00:00",
+    "last_updated": "2026-12-15T08:22:37.536295+00:00",
     "avg_goals": 1.4,
     "total_matches": 151,
     "total_goals": 422,
@@ -1443,13 +1443,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-14",
-      "time": "03:00 PM",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "matchday": 15
-    },
     {
       "date": "2026-12-19",
       "time": "07:30 AM",
