@@ -4,10 +4,10 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-15T08:22:38.640924+00:00",
+    "last_updated": "2026-12-16T04:58:03.722971+00:00",
     "avg_goals": 1.3,
-    "total_matches": 156,
-    "total_goals": 473,
+    "total_matches": 158,
+    "total_goals": 479,
     "avg_real": 1.516
   },
   "standings": [
@@ -73,12 +73,12 @@
     },
     {
       "team": "Juventus",
-      "pj": 14,
-      "gf": 23,
-      "ga": 15,
+      "pj": 15,
+      "gf": 24,
+      "ga": 17,
       "w": 7,
       "d": 3,
-      "l": 4,
+      "l": 5,
       "pts": 24
     },
     {
@@ -86,6 +86,16 @@
       "pj": 15,
       "gf": 19,
       "ga": 17,
+      "w": 6,
+      "d": 4,
+      "l": 5,
+      "pts": 22
+    },
+    {
+      "team": "Atalanta",
+      "pj": 15,
+      "gf": 28,
+      "ga": 27,
       "w": 6,
       "d": 4,
       "l": 5,
@@ -102,23 +112,13 @@
       "pts": 20
     },
     {
-      "team": "Atalanta",
-      "pj": 14,
-      "gf": 25,
-      "ga": 27,
-      "w": 5,
-      "d": 4,
-      "l": 5,
-      "pts": 19
-    },
-    {
       "team": "Genoa",
-      "pj": 14,
+      "pj": 15,
       "gf": 15,
-      "ga": 22,
+      "ga": 25,
       "w": 5,
       "d": 2,
-      "l": 7,
+      "l": 8,
       "pts": 17
     },
     {
@@ -143,13 +143,13 @@
     },
     {
       "team": "Monza",
-      "pj": 14,
-      "gf": 22,
-      "ga": 29,
-      "w": 4,
+      "pj": 15,
+      "gf": 24,
+      "ga": 30,
+      "w": 5,
       "d": 1,
       "l": 9,
-      "pts": 13
+      "pts": 16
     },
     {
       "team": "Lecce",
@@ -1599,6 +1599,22 @@
       "away": "AC Milan",
       "hg": 1,
       "ag": 1,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-14",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "hg": 3,
+      "ag": 0,
+      "matchday": 15
+    },
+    {
+      "date": "2026-12-14",
+      "home": "Juventus",
+      "away": "Monza",
+      "hg": 1,
+      "ag": 2,
       "matchday": 15
     }
   ],
