@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-16T04:58:02.385715+00:00",
+    "last_updated": "2026-12-17T02:57:56.290594+00:00",
     "avg_goals": 1.4,
     "total_matches": 152,
     "total_goals": 424,
@@ -1568,6 +1568,27 @@
       "time": "12:30 PM",
       "home": "Hull City",
       "away": "Liverpool",
+      "matchday": 17
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:00 PM",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "matchday": 17
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:00 AM",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "matchday": 17
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:30 AM",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
       "matchday": 17
     }
   ],
