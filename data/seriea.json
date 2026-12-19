@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-19T01:51:13.694038+00:00",
+    "last_updated": "2026-12-19T15:43:48.763469+00:00",
     "avg_goals": 1.3,
     "total_matches": 160,
     "total_goals": 493,
@@ -1640,13 +1640,6 @@
       "time": "02:45 PM",
       "home": "Roma",
       "away": "Juventus",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "09:00 AM",
-      "home": "Sassuolo",
-      "away": "Parma Calcio 1913",
       "matchday": 16
     },
     {

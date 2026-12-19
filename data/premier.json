@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-19T01:51:12.326258+00:00",
+    "last_updated": "2026-12-19T15:43:47.845240+00:00",
     "avg_goals": 1.4,
-    "total_matches": 152,
-    "total_goals": 424,
-    "avg_real": 1.395
+    "total_matches": 153,
+    "total_goals": 429,
+    "avg_real": 1.402
   },
   "standings": [
     {
@@ -53,12 +53,22 @@
     },
     {
       "team": "Brentford",
-      "pj": 15,
-      "gf": 28,
-      "ga": 13,
+      "pj": 16,
+      "gf": 29,
+      "ga": 17,
       "w": 6,
       "d": 7,
-      "l": 2,
+      "l": 3,
+      "pts": 25
+    },
+    {
+      "team": "Newcastle",
+      "pj": 16,
+      "gf": 25,
+      "ga": 21,
+      "w": 7,
+      "d": 4,
+      "l": 5,
       "pts": 25
     },
     {
@@ -90,16 +100,6 @@
       "d": 2,
       "l": 6,
       "pts": 23
-    },
-    {
-      "team": "Newcastle",
-      "pj": 15,
-      "gf": 21,
-      "ga": 20,
-      "w": 6,
-      "d": 4,
-      "l": 5,
-      "pts": 22
     },
     {
       "team": "Aston Villa",
@@ -1448,37 +1448,17 @@
       "hg": 2,
       "ag": 0,
       "matchday": 15
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "hg": 1,
+      "ag": 4,
+      "matchday": 16
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-19",
-      "time": "07:30 AM",
-      "home": "Brentford",
-      "away": "Newcastle",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "home": "Leeds United",
-      "away": "Fulham",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "home": "Bournemouth",
-      "away": "Coventry City",
-      "matchday": 16
-    },
     {
       "date": "2026-12-19",
       "time": "12:30 PM",

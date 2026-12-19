@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-19T01:51:19.764093+00:00",
+    "last_updated": "2026-12-19T15:43:55.800891+00:00",
     "avg_goals": 1.72,
-    "total_matches": 85,
-    "total_goals": 290,
-    "avg_real": 1.706
+    "total_matches": 87,
+    "total_goals": 295,
+    "avg_real": 1.695
   },
   "standings": [
     {
@@ -52,24 +52,24 @@
       "l": 3
     },
     {
-      "team": "Werder Bremen",
-      "gf": 23,
-      "ga": 18,
-      "pj": 12,
-      "pts": 20,
-      "w": 6,
+      "team": "1. FC Köln",
+      "gf": 22,
+      "ga": 16,
+      "pj": 13,
+      "pts": 23,
+      "w": 7,
       "d": 2,
       "l": 4
     },
     {
-      "team": "1. FC Köln",
-      "gf": 20,
-      "ga": 16,
-      "pj": 12,
+      "team": "Werder Bremen",
+      "gf": 24,
+      "ga": 20,
+      "pj": 13,
       "pts": 20,
       "w": 6,
       "d": 2,
-      "l": 4
+      "l": 5
     },
     {
       "team": "TSG Hoffenheim",
@@ -104,12 +104,12 @@
     {
       "team": "VfB Stuttgart",
       "gf": 14,
-      "ga": 27,
-      "pj": 12,
+      "ga": 29,
+      "pj": 13,
       "pts": 12,
       "w": 3,
       "d": 3,
-      "l": 6
+      "l": 7
     },
     {
       "team": "RB Leipzig",
@@ -122,6 +122,16 @@
       "l": 7
     },
     {
+      "team": "1. FC Nürnberg",
+      "gf": 18,
+      "ga": 31,
+      "pj": 13,
+      "pts": 11,
+      "w": 3,
+      "d": 2,
+      "l": 8
+    },
+    {
       "team": "Hamburger SV",
       "gf": 20,
       "ga": 25,
@@ -130,16 +140,6 @@
       "w": 2,
       "d": 3,
       "l": 7
-    },
-    {
-      "team": "1. FC Nürnberg",
-      "gf": 16,
-      "ga": 30,
-      "pj": 12,
-      "pts": 8,
-      "w": 2,
-      "d": 2,
-      "l": 8
     },
     {
       "team": "Mainz 05",
