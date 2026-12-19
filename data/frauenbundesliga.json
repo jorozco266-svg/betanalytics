@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-15T08:22:43.917714+00:00",
+    "last_updated": "2026-12-19T01:51:19.764093+00:00",
     "avg_goals": 1.72,
-    "total_matches": 84,
-    "total_goals": 287,
-    "avg_real": 1.708
+    "total_matches": 85,
+    "total_goals": 290,
+    "avg_real": 1.706
   },
   "standings": [
     {
@@ -33,11 +33,11 @@
     },
     {
       "team": "Eintracht Frankfurt",
-      "gf": 25,
+      "gf": 28,
       "ga": 12,
-      "pj": 12,
-      "pts": 26,
-      "w": 8,
+      "pj": 13,
+      "pts": 29,
+      "w": 9,
       "d": 2,
       "l": 2
     },
@@ -84,12 +84,12 @@
     {
       "team": "SC Freiburg",
       "gf": 13,
-      "ga": 21,
-      "pj": 12,
+      "ga": 24,
+      "pj": 13,
       "pts": 13,
       "w": 4,
       "d": 1,
-      "l": 7
+      "l": 8
     },
     {
       "team": "Union Berlin",

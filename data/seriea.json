@@ -4,22 +4,32 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-16T04:58:03.722971+00:00",
+    "last_updated": "2026-12-19T01:51:13.694038+00:00",
     "avg_goals": 1.3,
-    "total_matches": 158,
-    "total_goals": 479,
-    "avg_real": 1.516
+    "total_matches": 160,
+    "total_goals": 493,
+    "avg_real": 1.541
   },
   "standings": [
     {
       "team": "Lazio",
-      "pj": 15,
-      "gf": 34,
-      "ga": 13,
-      "w": 12,
+      "pj": 16,
+      "gf": 40,
+      "ga": 15,
+      "w": 13,
       "d": 3,
       "l": 0,
-      "pts": 39
+      "pts": 42
+    },
+    {
+      "team": "Inter Milan",
+      "pj": 16,
+      "gf": 48,
+      "ga": 25,
+      "w": 11,
+      "d": 4,
+      "l": 1,
+      "pts": 37
     },
     {
       "team": "AC Milan",
@@ -30,16 +40,6 @@
       "d": 4,
       "l": 1,
       "pts": 37
-    },
-    {
-      "team": "Inter Milan",
-      "pj": 15,
-      "gf": 43,
-      "ga": 24,
-      "w": 10,
-      "d": 4,
-      "l": 1,
-      "pts": 34
     },
     {
       "team": "Roma",
@@ -63,12 +63,12 @@
     },
     {
       "team": "Frosinone",
-      "pj": 15,
-      "gf": 35,
-      "ga": 26,
+      "pj": 16,
+      "gf": 37,
+      "ga": 32,
       "w": 8,
       "d": 3,
-      "l": 4,
+      "l": 5,
       "pts": 27
     },
     {
@@ -153,12 +153,12 @@
     },
     {
       "team": "Lecce",
-      "pj": 15,
-      "gf": 14,
-      "ga": 28,
+      "pj": 16,
+      "gf": 15,
+      "ga": 33,
       "w": 4,
       "d": 1,
-      "l": 10,
+      "l": 11,
       "pts": 13
     },
     {
@@ -1616,23 +1616,25 @@
       "hg": 1,
       "ag": 2,
       "matchday": 15
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "hg": 2,
+      "ag": 6,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "hg": 1,
+      "ag": 5,
+      "matchday": 16
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-18",
-      "time": "02:45 PM",
-      "home": "Lecce",
-      "away": "Inter Milan",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-18",
-      "time": "12:30 PM",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "matchday": 16
-    },
     {
       "date": "2026-12-19",
       "time": "02:45 PM",

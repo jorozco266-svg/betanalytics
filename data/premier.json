@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-17T02:57:56.290594+00:00",
+    "last_updated": "2026-12-19T01:51:12.326258+00:00",
     "avg_goals": 1.4,
     "total_matches": 152,
     "total_goals": 424,
@@ -1590,6 +1590,27 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "matchday": 17
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:30 PM",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:30 PM",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-29",
+      "time": "03:15 PM",
+      "home": "Everton",
+      "away": "Manchester City",
+      "matchday": 18
     }
   ],
   "hist_season": {
