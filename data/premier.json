@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-20T01:38:48.180551+00:00",
+    "last_updated": "2026-12-20T15:59:16.371312+00:00",
     "avg_goals": 1.4,
     "total_matches": 157,
     "total_goals": 440,
@@ -1491,27 +1491,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-20",
-      "time": "09:00 AM",
-      "home": "Brighton",
-      "away": "Ipswich Town",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-20",
-      "time": "09:00 AM",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-20",
-      "time": "09:00 AM",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "matchday": 16
-    },
     {
       "date": "2026-12-20",
       "time": "11:30 AM",

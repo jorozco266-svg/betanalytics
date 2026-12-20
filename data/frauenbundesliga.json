@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-19T15:43:55.800891+00:00",
+    "last_updated": "2026-12-20T15:59:23.913169+00:00",
     "avg_goals": 1.72,
-    "total_matches": 87,
-    "total_goals": 295,
-    "avg_real": 1.695
+    "total_matches": 88,
+    "total_goals": 296,
+    "avg_real": 1.682
   },
   "standings": [
     {
@@ -74,12 +74,22 @@
     {
       "team": "TSG Hoffenheim",
       "gf": 18,
-      "ga": 17,
-      "pj": 12,
+      "ga": 18,
+      "pj": 13,
       "pts": 16,
       "w": 5,
       "d": 1,
-      "l": 6
+      "l": 7
+    },
+    {
+      "team": "RB Leipzig",
+      "gf": 19,
+      "ga": 25,
+      "pj": 13,
+      "pts": 14,
+      "w": 4,
+      "d": 2,
+      "l": 7
     },
     {
       "team": "SC Freiburg",
@@ -109,16 +119,6 @@
       "pts": 12,
       "w": 3,
       "d": 3,
-      "l": 7
-    },
-    {
-      "team": "RB Leipzig",
-      "gf": 18,
-      "ga": 25,
-      "pj": 12,
-      "pts": 11,
-      "w": 3,
-      "d": 2,
       "l": 7
     },
     {
