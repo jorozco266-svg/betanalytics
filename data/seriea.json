@@ -4,11 +4,11 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-19T15:43:48.763469+00:00",
+    "last_updated": "2026-12-20T01:38:49.862242+00:00",
     "avg_goals": 1.3,
-    "total_matches": 160,
-    "total_goals": 493,
-    "avg_real": 1.541
+    "total_matches": 163,
+    "total_goals": 503,
+    "avg_real": 1.543
   },
   "standings": [
     {
@@ -22,6 +22,16 @@
       "pts": 42
     },
     {
+      "team": "AC Milan",
+      "pj": 17,
+      "gf": 34,
+      "ga": 17,
+      "w": 11,
+      "d": 5,
+      "l": 1,
+      "pts": 38
+    },
+    {
       "team": "Inter Milan",
       "pj": 16,
       "gf": 48,
@@ -32,34 +42,34 @@
       "pts": 37
     },
     {
-      "team": "AC Milan",
-      "pj": 16,
-      "gf": 33,
-      "ga": 16,
-      "w": 11,
-      "d": 4,
-      "l": 1,
-      "pts": 37
-    },
-    {
       "team": "Roma",
-      "pj": 15,
+      "pj": 16,
       "gf": 41,
-      "ga": 14,
+      "ga": 17,
       "w": 10,
       "d": 3,
-      "l": 2,
+      "l": 3,
       "pts": 33
     },
     {
       "team": "Como",
-      "pj": 15,
-      "gf": 25,
-      "ga": 13,
+      "pj": 16,
+      "gf": 26,
+      "ga": 14,
       "w": 10,
-      "d": 2,
+      "d": 3,
       "l": 3,
-      "pts": 32
+      "pts": 33
+    },
+    {
+      "team": "Juventus",
+      "pj": 16,
+      "gf": 27,
+      "ga": 17,
+      "w": 8,
+      "d": 3,
+      "l": 5,
+      "pts": 27
     },
     {
       "team": "Frosinone",
@@ -70,16 +80,6 @@
       "d": 3,
       "l": 5,
       "pts": 27
-    },
-    {
-      "team": "Juventus",
-      "pj": 15,
-      "gf": 24,
-      "ga": 17,
-      "w": 7,
-      "d": 3,
-      "l": 5,
-      "pts": 24
     },
     {
       "team": "Bologna",
@@ -152,6 +152,16 @@
       "pts": 16
     },
     {
+      "team": "Sassuolo",
+      "pj": 16,
+      "gf": 22,
+      "ga": 34,
+      "w": 4,
+      "d": 3,
+      "l": 9,
+      "pts": 15
+    },
+    {
       "team": "Lecce",
       "pj": 16,
       "gf": 15,
@@ -172,26 +182,6 @@
       "pts": 12
     },
     {
-      "team": "Sassuolo",
-      "pj": 15,
-      "gf": 18,
-      "ga": 33,
-      "w": 3,
-      "d": 3,
-      "l": 9,
-      "pts": 12
-    },
-    {
-      "team": "Parma Calcio 1913",
-      "pj": 16,
-      "gf": 11,
-      "ga": 27,
-      "w": 3,
-      "d": 2,
-      "l": 11,
-      "pts": 11
-    },
-    {
       "team": "Venezia",
       "pj": 15,
       "gf": 10,
@@ -199,6 +189,16 @@
       "w": 3,
       "d": 2,
       "l": 10,
+      "pts": 11
+    },
+    {
+      "team": "Parma Calcio 1913",
+      "pj": 17,
+      "gf": 12,
+      "ga": 31,
+      "w": 3,
+      "d": 2,
+      "l": 12,
       "pts": 11
     },
     {
@@ -1632,23 +1632,33 @@
       "hg": 1,
       "ag": 5,
       "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Sassuolo",
+      "away": "Parma Calcio 1913",
+      "hg": 4,
+      "ag": 1,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "AC Milan",
+      "away": "Como",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Roma",
+      "away": "Juventus",
+      "hg": 0,
+      "ag": 3,
+      "matchday": 16
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-19",
-      "time": "02:45 PM",
-      "home": "Roma",
-      "away": "Juventus",
-      "matchday": 16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:00 PM",
-      "home": "AC Milan",
-      "away": "Como",
-      "matchday": 16
-    },
     {
       "date": "2026-12-20",
       "time": "02:45 PM",

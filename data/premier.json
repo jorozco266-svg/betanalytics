@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-19T15:43:47.845240+00:00",
+    "last_updated": "2026-12-20T01:38:48.180551+00:00",
     "avg_goals": 1.4,
-    "total_matches": 153,
-    "total_goals": 429,
-    "avg_real": 1.402
+    "total_matches": 157,
+    "total_goals": 440,
+    "avg_real": 1.401
   },
   "standings": [
     {
@@ -23,13 +23,23 @@
     },
     {
       "team": "Manchester City",
-      "pj": 15,
-      "gf": 30,
-      "ga": 20,
-      "w": 8,
+      "pj": 16,
+      "gf": 32,
+      "ga": 21,
+      "w": 9,
       "d": 4,
       "l": 3,
-      "pts": 28
+      "pts": 31
+    },
+    {
+      "team": "Liverpool",
+      "pj": 16,
+      "gf": 23,
+      "ga": 16,
+      "w": 8,
+      "d": 5,
+      "l": 3,
+      "pts": 29
     },
     {
       "team": "Brighton",
@@ -42,14 +52,14 @@
       "pts": 27
     },
     {
-      "team": "Liverpool",
-      "pj": 15,
-      "gf": 21,
-      "ga": 15,
+      "team": "Leeds United",
+      "pj": 16,
+      "gf": 22,
+      "ga": 12,
       "w": 7,
-      "d": 5,
+      "d": 6,
       "l": 3,
-      "pts": 26
+      "pts": 27
     },
     {
       "team": "Brentford",
@@ -73,22 +83,12 @@
     },
     {
       "team": "Hull City",
-      "pj": 15,
-      "gf": 21,
-      "ga": 14,
+      "pj": 16,
+      "gf": 22,
+      "ga": 16,
       "w": 6,
       "d": 6,
-      "l": 3,
-      "pts": 24
-    },
-    {
-      "team": "Leeds United",
-      "pj": 15,
-      "gf": 19,
-      "ga": 12,
-      "w": 6,
-      "d": 6,
-      "l": 3,
+      "l": 4,
       "pts": 24
     },
     {
@@ -102,6 +102,16 @@
       "pts": 23
     },
     {
+      "team": "Bournemouth",
+      "pj": 16,
+      "gf": 22,
+      "ga": 22,
+      "w": 6,
+      "d": 5,
+      "l": 5,
+      "pts": 23
+    },
+    {
       "team": "Aston Villa",
       "pj": 16,
       "gf": 27,
@@ -112,23 +122,13 @@
       "pts": 22
     },
     {
-      "team": "Bournemouth",
-      "pj": 15,
-      "gf": 21,
-      "ga": 21,
-      "w": 6,
-      "d": 4,
-      "l": 5,
-      "pts": 22
-    },
-    {
       "team": "Tottenham",
-      "pj": 15,
-      "gf": 16,
-      "ga": 15,
+      "pj": 16,
+      "gf": 17,
+      "ga": 17,
       "w": 5,
       "d": 5,
-      "l": 5,
+      "l": 6,
       "pts": 20
     },
     {
@@ -142,6 +142,16 @@
       "pts": 18
     },
     {
+      "team": "Coventry City",
+      "pj": 16,
+      "gf": 17,
+      "ga": 34,
+      "w": 5,
+      "d": 1,
+      "l": 10,
+      "pts": 16
+    },
+    {
       "team": "Nottingham Forest",
       "pj": 16,
       "gf": 15,
@@ -152,23 +162,13 @@
       "pts": 15
     },
     {
-      "team": "Coventry City",
-      "pj": 15,
-      "gf": 16,
-      "ga": 33,
-      "w": 5,
-      "d": 0,
-      "l": 10,
-      "pts": 15
-    },
-    {
       "team": "Fulham",
-      "pj": 15,
+      "pj": 16,
       "gf": 15,
-      "ga": 20,
+      "ga": 23,
       "w": 2,
       "d": 7,
-      "l": 6,
+      "l": 7,
       "pts": 13
     },
     {
@@ -1456,16 +1456,41 @@
       "hg": 1,
       "ag": 4,
       "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "hg": 3,
+      "ag": 0,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 16
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-19",
-      "time": "12:30 PM",
-      "home": "Liverpool",
-      "away": "Tottenham",
-      "matchday": 16
-    },
     {
       "date": "2026-12-20",
       "time": "09:00 AM",
@@ -1590,6 +1615,55 @@
       "time": "03:15 PM",
       "home": "Everton",
       "away": "Manchester City",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "02:30 PM",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "02:30 PM",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "02:30 PM",
+      "home": "Newcastle",
+      "away": "Nottingham Forest",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "02:30 PM",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "02:30 PM",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "03:15 PM",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-30",
+      "time": "03:15 PM",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
       "matchday": 18
     }
   ],
