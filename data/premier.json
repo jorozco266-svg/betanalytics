@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-21T01:47:26.138042+00:00",
+    "last_updated": "2026-12-21T20:06:36.570142+00:00",
     "avg_goals": 1.4,
     "total_matches": 161,
     "total_goals": 456,
@@ -1523,13 +1523,6 @@
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-21",
-      "time": "03:00 PM",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "matchday": 16
-    },
     {
       "date": "2026-12-26",
       "time": "03:00 PM",

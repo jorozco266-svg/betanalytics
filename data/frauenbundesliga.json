@@ -4,11 +4,11 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-21T01:47:33.552834+00:00",
+    "last_updated": "2026-12-21T20:06:44.680876+00:00",
     "avg_goals": 1.72,
-    "total_matches": 90,
-    "total_goals": 303,
-    "avg_real": 1.683
+    "total_matches": 91,
+    "total_goals": 308,
+    "avg_real": 1.692
   },
   "standings": [
     {
@@ -23,11 +23,11 @@
     },
     {
       "team": "VfL Wolfsburg",
-      "gf": 34,
-      "ga": 14,
-      "pj": 12,
-      "pts": 30,
-      "w": 10,
+      "gf": 38,
+      "ga": 15,
+      "pj": 13,
+      "pts": 33,
+      "w": 11,
       "d": 0,
       "l": 2
     },
@@ -103,13 +103,13 @@
     },
     {
       "team": "Union Berlin",
-      "gf": 15,
-      "ga": 22,
-      "pj": 12,
+      "gf": 16,
+      "ga": 26,
+      "pj": 13,
       "pts": 12,
       "w": 3,
       "d": 3,
-      "l": 6
+      "l": 7
     },
     {
       "team": "VfB Stuttgart",
