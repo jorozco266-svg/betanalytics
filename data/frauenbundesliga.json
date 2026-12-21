@@ -4,20 +4,20 @@
     "league_key": "frauenbundesliga",
     "season": "2026-2027",
     "source": "wikipedia",
-    "last_updated": "2026-12-20T15:59:23.913169+00:00",
+    "last_updated": "2026-12-21T01:47:33.552834+00:00",
     "avg_goals": 1.72,
-    "total_matches": 88,
-    "total_goals": 296,
-    "avg_real": 1.682
+    "total_matches": 90,
+    "total_goals": 303,
+    "avg_real": 1.683
   },
   "standings": [
     {
       "team": "Bayern Munich",
-      "gf": 42,
-      "ga": 9,
-      "pj": 12,
-      "pts": 36,
-      "w": 12,
+      "gf": 45,
+      "ga": 10,
+      "pj": 13,
+      "pts": 39,
+      "w": 13,
       "d": 0,
       "l": 0
     },
@@ -43,13 +43,13 @@
     },
     {
       "team": "Bayer Leverkusen",
-      "gf": 22,
-      "ga": 15,
-      "pj": 12,
+      "gf": 23,
+      "ga": 17,
+      "pj": 13,
       "pts": 23,
       "w": 7,
       "d": 2,
-      "l": 3
+      "l": 4
     },
     {
       "team": "1. FC Köln",
@@ -133,21 +133,21 @@
     },
     {
       "team": "Hamburger SV",
-      "gf": 20,
-      "ga": 25,
-      "pj": 12,
+      "gf": 21,
+      "ga": 28,
+      "pj": 13,
       "pts": 9,
       "w": 2,
       "d": 3,
-      "l": 7
+      "l": 8
     },
     {
       "team": "Mainz 05",
-      "gf": 7,
-      "ga": 36,
-      "pj": 12,
-      "pts": 4,
-      "w": 1,
+      "gf": 9,
+      "ga": 37,
+      "pj": 13,
+      "pts": 7,
+      "w": 2,
       "d": 1,
       "l": 10
     }

@@ -4,11 +4,11 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-20T15:59:17.364680+00:00",
+    "last_updated": "2026-12-21T01:47:27.368896+00:00",
     "avg_goals": 1.3,
-    "total_matches": 164,
-    "total_goals": 507,
-    "avg_real": 1.546
+    "total_matches": 168,
+    "total_goals": 517,
+    "avg_real": 1.539
   },
   "standings": [
     {
@@ -93,63 +93,63 @@
     },
     {
       "team": "Atalanta",
-      "pj": 15,
-      "gf": 28,
-      "ga": 27,
+      "pj": 16,
+      "gf": 30,
+      "ga": 29,
       "w": 6,
-      "d": 4,
+      "d": 5,
       "l": 5,
-      "pts": 22
+      "pts": 23
     },
     {
       "team": "Napoli",
-      "pj": 15,
-      "gf": 20,
-      "ga": 16,
+      "pj": 16,
+      "gf": 22,
+      "ga": 18,
       "w": 5,
-      "d": 5,
+      "d": 6,
       "l": 5,
-      "pts": 20
-    },
-    {
-      "team": "Genoa",
-      "pj": 15,
-      "gf": 15,
-      "ga": 25,
-      "w": 5,
-      "d": 2,
-      "l": 8,
-      "pts": 17
-    },
-    {
-      "team": "Cagliari",
-      "pj": 15,
-      "gf": 11,
-      "ga": 21,
-      "w": 5,
-      "d": 2,
-      "l": 8,
-      "pts": 17
+      "pts": 21
     },
     {
       "team": "Torino",
-      "pj": 15,
-      "gf": 21,
+      "pj": 16,
+      "gf": 22,
       "ga": 25,
-      "w": 4,
+      "w": 5,
       "d": 4,
       "l": 7,
-      "pts": 16
+      "pts": 19
     },
     {
       "team": "Monza",
-      "pj": 15,
-      "gf": 24,
-      "ga": 30,
-      "w": 5,
+      "pj": 16,
+      "gf": 26,
+      "ga": 31,
+      "w": 6,
       "d": 1,
       "l": 9,
-      "pts": 16
+      "pts": 19
+    },
+    {
+      "team": "Cagliari",
+      "pj": 16,
+      "gf": 11,
+      "ga": 22,
+      "w": 5,
+      "d": 2,
+      "l": 9,
+      "pts": 17
+    },
+    {
+      "team": "Genoa",
+      "pj": 16,
+      "gf": 15,
+      "ga": 27,
+      "w": 5,
+      "d": 2,
+      "l": 9,
+      "pts": 17
     },
     {
       "team": "Sassuolo",
@@ -182,13 +182,23 @@
       "pts": 12
     },
     {
+      "team": "Udinese",
+      "pj": 16,
+      "gf": 18,
+      "ga": 33,
+      "w": 3,
+      "d": 3,
+      "l": 10,
+      "pts": 12
+    },
+    {
       "team": "Venezia",
-      "pj": 15,
-      "gf": 10,
-      "ga": 26,
+      "pj": 16,
+      "gf": 11,
+      "ga": 28,
       "w": 3,
       "d": 2,
-      "l": 10,
+      "l": 11,
       "pts": 11
     },
     {
@@ -200,16 +210,6 @@
       "d": 2,
       "l": 12,
       "pts": 11
-    },
-    {
-      "team": "Udinese",
-      "pj": 15,
-      "gf": 16,
-      "ga": 33,
-      "w": 2,
-      "d": 3,
-      "l": 10,
-      "pts": 9
     },
     {
       "team": "FC Internazionale Milano",
@@ -1664,24 +1664,41 @@
       "hg": 1,
       "ag": 3,
       "matchday": 16
-    }
-  ],
-  "fixtures": [
+    },
     {
       "date": "2026-12-20",
-      "time": "02:45 PM",
-      "home": "Atalanta",
-      "away": "Napoli",
+      "home": "Torino",
+      "away": "Cagliari",
+      "hg": 1,
+      "ag": 0,
       "matchday": 16
     },
     {
       "date": "2026-12-20",
-      "time": "12:00 PM",
+      "home": "Venezia",
+      "away": "Monza",
+      "hg": 1,
+      "ag": 2,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
       "home": "Genoa",
       "away": "Udinese",
+      "hg": 0,
+      "ag": 2,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "hg": 2,
+      "ag": 2,
       "matchday": 16
     }
   ],
+  "fixtures": [],
   "hist_season": {
     "season": "2025-26",
     "pj_per_team": 38,

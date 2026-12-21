@@ -4,22 +4,22 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-20T15:59:16.371312+00:00",
+    "last_updated": "2026-12-21T01:47:26.138042+00:00",
     "avg_goals": 1.4,
-    "total_matches": 157,
-    "total_goals": 440,
-    "avg_real": 1.401
+    "total_matches": 161,
+    "total_goals": 456,
+    "avg_real": 1.416
   },
   "standings": [
     {
       "team": "Arsenal",
-      "pj": 15,
-      "gf": 25,
-      "ga": 12,
-      "w": 10,
+      "pj": 16,
+      "gf": 28,
+      "ga": 14,
+      "w": 11,
       "d": 4,
       "l": 1,
-      "pts": 34
+      "pts": 37
     },
     {
       "team": "Manchester City",
@@ -32,6 +32,16 @@
       "pts": 31
     },
     {
+      "team": "Brighton",
+      "pj": 16,
+      "gf": 32,
+      "ga": 11,
+      "w": 9,
+      "d": 3,
+      "l": 4,
+      "pts": 30
+    },
+    {
       "team": "Liverpool",
       "pj": 16,
       "gf": 23,
@@ -40,16 +50,6 @@
       "d": 5,
       "l": 3,
       "pts": 29
-    },
-    {
-      "team": "Brighton",
-      "pj": 15,
-      "gf": 28,
-      "ga": 11,
-      "w": 8,
-      "d": 3,
-      "l": 4,
-      "pts": 27
     },
     {
       "team": "Leeds United",
@@ -133,12 +133,22 @@
     },
     {
       "team": "Everton",
-      "pj": 15,
-      "gf": 17,
-      "ga": 21,
+      "pj": 16,
+      "gf": 18,
+      "ga": 23,
       "w": 4,
       "d": 6,
-      "l": 5,
+      "l": 6,
+      "pts": 18
+    },
+    {
+      "team": "Nottingham Forest",
+      "pj": 17,
+      "gf": 17,
+      "ga": 22,
+      "w": 4,
+      "d": 6,
+      "l": 7,
       "pts": 18
     },
     {
@@ -152,14 +162,14 @@
       "pts": 16
     },
     {
-      "team": "Nottingham Forest",
+      "team": "Sunderland",
       "pj": 16,
-      "gf": 15,
-      "ga": 21,
+      "gf": 14,
+      "ga": 25,
       "w": 3,
-      "d": 6,
-      "l": 7,
-      "pts": 15
+      "d": 5,
+      "l": 8,
+      "pts": 14
     },
     {
       "team": "Fulham",
@@ -172,43 +182,33 @@
       "pts": 13
     },
     {
-      "team": "Sunderland",
-      "pj": 15,
-      "gf": 12,
-      "ga": 23,
+      "team": "Crystal Palace",
+      "pj": 16,
+      "gf": 22,
+      "ga": 38,
       "w": 3,
-      "d": 4,
-      "l": 8,
-      "pts": 13
+      "d": 3,
+      "l": 10,
+      "pts": 12
     },
     {
       "team": "Ipswich Town",
-      "pj": 15,
+      "pj": 16,
       "gf": 18,
-      "ga": 31,
+      "ga": 35,
       "w": 3,
       "d": 3,
-      "l": 9,
+      "l": 10,
       "pts": 12
     },
     {
       "team": "Manchester United",
-      "pj": 15,
-      "gf": 19,
-      "ga": 32,
+      "pj": 16,
+      "gf": 21,
+      "ga": 35,
       "w": 2,
       "d": 5,
-      "l": 8,
-      "pts": 11
-    },
-    {
-      "team": "Crystal Palace",
-      "pj": 15,
-      "gf": 20,
-      "ga": 36,
-      "w": 3,
-      "d": 2,
-      "l": 10,
+      "l": 9,
       "pts": 11
     },
     {
@@ -1488,16 +1488,41 @@
       "hg": 2,
       "ag": 1,
       "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Brighton",
+      "away": "Ipswich Town",
+      "hg": 4,
+      "ag": 0,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "hg": 2,
+      "ag": 1,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "hg": 2,
+      "ag": 2,
+      "matchday": 16
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "hg": 3,
+      "ag": 2,
+      "matchday": 16
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-20",
-      "time": "11:30 AM",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "matchday": 16
-    },
     {
       "date": "2026-12-21",
       "time": "03:00 PM",
