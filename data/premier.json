@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-21T20:06:36.570142+00:00",
+    "last_updated": "2026-12-22T03:39:25.569499+00:00",
     "avg_goals": 1.4,
-    "total_matches": 161,
-    "total_goals": 456,
-    "avg_real": 1.416
+    "total_matches": 162,
+    "total_goals": 458,
+    "avg_real": 1.414
   },
   "standings": [
     {
@@ -82,6 +82,16 @@
       "pts": 25
     },
     {
+      "team": "Aston Villa",
+      "pj": 17,
+      "gf": 29,
+      "ga": 27,
+      "w": 6,
+      "d": 7,
+      "l": 4,
+      "pts": 25
+    },
+    {
       "team": "Hull City",
       "pj": 16,
       "gf": 22,
@@ -93,12 +103,12 @@
     },
     {
       "team": "Chelsea",
-      "pj": 15,
+      "pj": 16,
       "gf": 30,
-      "ga": 27,
+      "ga": 29,
       "w": 7,
       "d": 2,
-      "l": 6,
+      "l": 7,
       "pts": 23
     },
     {
@@ -110,16 +120,6 @@
       "d": 5,
       "l": 5,
       "pts": 23
-    },
-    {
-      "team": "Aston Villa",
-      "pj": 16,
-      "gf": 27,
-      "ga": 27,
-      "w": 5,
-      "d": 7,
-      "l": 4,
-      "pts": 22
     },
     {
       "team": "Tottenham",
@@ -1520,6 +1520,14 @@
       "hg": 3,
       "ag": 2,
       "matchday": 16
+    },
+    {
+      "date": "2026-12-21",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "hg": 0,
+      "ag": 2,
+      "matchday": 16
     }
   ],
   "fixtures": [
@@ -1662,6 +1670,13 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "matchday": 18
+    },
+    {
+      "date": "2027-01-01",
+      "time": "03:00 PM",
+      "home": "Leeds United",
+      "away": "Everton",
+      "matchday": 19
     }
   ],
   "hist_season": {
