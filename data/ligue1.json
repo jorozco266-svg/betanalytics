@@ -4,7 +4,7 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-14T02:22:33.987545+00:00",
+    "last_updated": "2026-12-23T03:02:39.316973+00:00",
     "avg_goals": 1.35,
     "total_matches": 136,
     "total_goals": 396,
@@ -1452,7 +1452,43 @@
       "matchday": 14
     }
   ],
-  "fixtures": [],
+  "fixtures": [
+    {
+      "date": "2027-01-02",
+      "time": "03:00 PM",
+      "home": "Troyes",
+      "away": "Rennes",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-02",
+      "time": "03:00 PM",
+      "home": "Toulouse",
+      "away": "Angers",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-02",
+      "time": "03:00 PM",
+      "home": "Monaco",
+      "away": "Nice",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-02",
+      "time": "03:00 PM",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-02",
+      "time": "11:00 AM",
+      "home": "Brest",
+      "away": "Marseille",
+      "matchday": 15
+    }
+  ],
   "hist_season": {
     "season": "2025-26",
     "pj_per_team": 34,

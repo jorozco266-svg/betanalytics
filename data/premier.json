@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-22T03:39:25.569499+00:00",
+    "last_updated": "2026-12-23T03:02:37.128683+00:00",
     "avg_goals": 1.4,
     "total_matches": 162,
     "total_goals": 458,
@@ -1676,6 +1676,55 @@
       "time": "03:00 PM",
       "home": "Leeds United",
       "away": "Everton",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "07:30 AM",
+      "home": "Brighton",
+      "away": "Manchester United",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-02",
+      "time": "12:30 PM",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
       "matchday": 19
     }
   ],
