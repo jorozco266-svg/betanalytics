@@ -4,7 +4,7 @@
     "league_key": "ligue1",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-23T03:02:39.316973+00:00",
+    "last_updated": "2026-12-24T02:59:29.943774+00:00",
     "avg_goals": 1.35,
     "total_matches": 136,
     "total_goals": 396,
@@ -1486,6 +1486,34 @@
       "time": "11:00 AM",
       "home": "Brest",
       "away": "Marseille",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-03",
+      "time": "02:45 PM",
+      "home": "Lens",
+      "away": "Paris Saint-Germain",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:00 AM",
+      "home": "Le Mans",
+      "away": "Lyon",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-03",
+      "time": "11:15 AM",
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "matchday": 15
+    },
+    {
+      "date": "2027-01-03",
+      "time": "11:15 AM",
+      "home": "Lille",
+      "away": "Strasbourg",
       "matchday": 15
     }
   ],

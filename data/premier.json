@@ -4,7 +4,7 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-23T03:02:37.128683+00:00",
+    "last_updated": "2026-12-24T02:59:28.163697+00:00",
     "avg_goals": 1.4,
     "total_matches": 162,
     "total_goals": 458,
@@ -1725,6 +1725,20 @@
       "time": "12:30 PM",
       "home": "Bournemouth",
       "away": "Aston Villa",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:00 AM",
+      "home": "Chelsea",
+      "away": "Newcastle",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-03",
+      "time": "11:30 AM",
+      "home": "Manchester City",
+      "away": "Tottenham",
       "matchday": 19
     }
   ],
