@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-26T02:43:06.210920+00:00",
+    "last_updated": "2026-12-26T16:47:20.484859+00:00",
     "avg_goals": 1.4,
-    "total_matches": 162,
-    "total_goals": 458,
-    "avg_real": 1.414
+    "total_matches": 163,
+    "total_goals": 460,
+    "avg_real": 1.411
   },
   "standings": [
     {
@@ -52,13 +52,23 @@
       "pts": 29
     },
     {
+      "team": "Aston Villa",
+      "pj": 18,
+      "gf": 31,
+      "ga": 27,
+      "w": 7,
+      "d": 7,
+      "l": 4,
+      "pts": 28
+    },
+    {
       "team": "Leeds United",
-      "pj": 16,
+      "pj": 17,
       "gf": 22,
-      "ga": 12,
+      "ga": 14,
       "w": 7,
       "d": 6,
-      "l": 3,
+      "l": 4,
       "pts": 27
     },
     {
@@ -79,16 +89,6 @@
       "w": 7,
       "d": 4,
       "l": 5,
-      "pts": 25
-    },
-    {
-      "team": "Aston Villa",
-      "pj": 17,
-      "gf": 29,
-      "ga": 27,
-      "w": 6,
-      "d": 7,
-      "l": 4,
       "pts": 25
     },
     {
@@ -1528,6 +1528,14 @@
       "hg": 0,
       "ag": 2,
       "matchday": 16
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "hg": 2,
+      "ag": 0,
+      "matchday": 17
     }
   ],
   "fixtures": [
@@ -1536,41 +1544,6 @@
       "time": "03:00 PM",
       "home": "Newcastle",
       "away": "Manchester City",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:30 AM",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:00 AM",
-      "home": "Everton",
-      "away": "Sunderland",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:00 AM",
-      "home": "Fulham",
-      "away": "Brighton",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:00 AM",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:00 AM",
-      "home": "Ipswich Town",
-      "away": "Brentford",
       "matchday": 17
     },
     {
