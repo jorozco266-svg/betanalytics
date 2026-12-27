@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-27T02:12:16.830187+00:00",
+    "last_updated": "2026-12-27T17:17:24.975547+00:00",
     "avg_goals": 1.4,
-    "total_matches": 169,
-    "total_goals": 472,
-    "avg_real": 1.396
+    "total_matches": 170,
+    "total_goals": 476,
+    "avg_real": 1.4
   },
   "standings": [
     {
@@ -82,6 +82,16 @@
       "pts": 26
     },
     {
+      "team": "Chelsea",
+      "pj": 17,
+      "gf": 33,
+      "ga": 30,
+      "w": 8,
+      "d": 2,
+      "l": 7,
+      "pts": 26
+    },
+    {
       "team": "Hull City",
       "pj": 17,
       "gf": 23,
@@ -100,16 +110,6 @@
       "d": 4,
       "l": 6,
       "pts": 25
-    },
-    {
-      "team": "Chelsea",
-      "pj": 16,
-      "gf": 30,
-      "ga": 29,
-      "w": 7,
-      "d": 2,
-      "l": 7,
-      "pts": 23
     },
     {
       "team": "Tottenham",
@@ -163,12 +163,12 @@
     },
     {
       "team": "Coventry City",
-      "pj": 16,
-      "gf": 17,
-      "ga": 34,
+      "pj": 17,
+      "gf": 18,
+      "ga": 37,
       "w": 5,
       "d": 1,
-      "l": 10,
+      "l": 11,
       "pts": 16
     },
     {
@@ -1584,6 +1584,14 @@
       "hg": 1,
       "ag": 2,
       "matchday": 17
+    },
+    {
+      "date": "2026-12-27",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "hg": 1,
+      "ag": 3,
+      "matchday": 17
     }
   ],
   "fixtures": [
@@ -1592,20 +1600,6 @@
       "time": "02:00 PM",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-27",
-      "time": "09:00 AM",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "matchday": 17
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:30 AM",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
       "matchday": 17
     },
     {
