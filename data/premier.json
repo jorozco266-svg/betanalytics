@@ -4,22 +4,22 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-27T17:17:24.975547+00:00",
+    "last_updated": "2026-12-28T21:24:20.212064+00:00",
     "avg_goals": 1.4,
-    "total_matches": 170,
-    "total_goals": 476,
-    "avg_real": 1.4
+    "total_matches": 172,
+    "total_goals": 480,
+    "avg_real": 1.395
   },
   "standings": [
     {
       "team": "Arsenal",
-      "pj": 16,
-      "gf": 28,
-      "ga": 14,
+      "pj": 17,
+      "gf": 29,
+      "ga": 15,
       "w": 11,
-      "d": 4,
+      "d": 5,
       "l": 1,
-      "pts": 37
+      "pts": 38
     },
     {
       "team": "Manchester City",
@@ -132,16 +132,6 @@
       "pts": 23
     },
     {
-      "team": "Nottingham Forest",
-      "pj": 17,
-      "gf": 17,
-      "ga": 22,
-      "w": 4,
-      "d": 6,
-      "l": 7,
-      "pts": 18
-    },
-    {
       "team": "Everton",
       "pj": 17,
       "gf": 18,
@@ -149,6 +139,16 @@
       "w": 4,
       "d": 6,
       "l": 7,
+      "pts": 18
+    },
+    {
+      "team": "Nottingham Forest",
+      "pj": 18,
+      "gf": 17,
+      "ga": 24,
+      "w": 4,
+      "d": 6,
+      "l": 8,
       "pts": 18
     },
     {
@@ -172,6 +172,16 @@
       "pts": 16
     },
     {
+      "team": "Manchester United",
+      "pj": 17,
+      "gf": 23,
+      "ga": 35,
+      "w": 3,
+      "d": 5,
+      "l": 9,
+      "pts": 14
+    },
+    {
       "team": "Fulham",
       "pj": 17,
       "gf": 15,
@@ -179,6 +189,16 @@
       "w": 2,
       "d": 7,
       "l": 8,
+      "pts": 13
+    },
+    {
+      "team": "Crystal Palace",
+      "pj": 17,
+      "gf": 23,
+      "ga": 39,
+      "w": 3,
+      "d": 4,
+      "l": 10,
       "pts": 13
     },
     {
@@ -190,26 +210,6 @@
       "d": 4,
       "l": 10,
       "pts": 13
-    },
-    {
-      "team": "Crystal Palace",
-      "pj": 16,
-      "gf": 22,
-      "ga": 38,
-      "w": 3,
-      "d": 3,
-      "l": 10,
-      "pts": 12
-    },
-    {
-      "team": "Manchester United",
-      "pj": 16,
-      "gf": 21,
-      "ga": 35,
-      "w": 2,
-      "d": 5,
-      "l": 9,
-      "pts": 11
     },
     {
       "team": "Brighton & Hove Albion FC",
@@ -1592,220 +1592,25 @@
       "hg": 1,
       "ag": 3,
       "matchday": 17
-    }
-  ],
-  "fixtures": [
+    },
     {
       "date": "2026-12-27",
-      "time": "02:00 PM",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "hg": 2,
+      "ag": 0,
       "matchday": 17
     },
     {
-      "date": "2026-12-29",
-      "time": "02:30 PM",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-29",
-      "time": "02:30 PM",
-      "home": "Tottenham",
-      "away": "Brighton",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-29",
-      "time": "03:15 PM",
-      "home": "Everton",
-      "away": "Manchester City",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:30 PM",
-      "home": "Fulham",
+      "date": "2026-12-27",
+      "home": "Crystal Palace",
       "away": "Arsenal",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:30 PM",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:30 PM",
-      "home": "Newcastle",
-      "away": "Nottingham Forest",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:30 PM",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:30 PM",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "03:15 PM",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-30",
-      "time": "03:15 PM",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "matchday": 18
-    },
-    {
-      "date": "2027-01-01",
-      "time": "03:00 PM",
-      "home": "Leeds United",
-      "away": "Everton",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "07:30 AM",
-      "home": "Brighton",
-      "away": "Manchester United",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:00 AM",
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:00 AM",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:00 AM",
-      "home": "Sunderland",
-      "away": "Hull City",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:00 AM",
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:00 AM",
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-02",
-      "time": "12:30 PM",
-      "home": "Bournemouth",
-      "away": "Aston Villa",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-03",
-      "time": "09:00 AM",
-      "home": "Chelsea",
-      "away": "Newcastle",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-03",
-      "time": "11:30 AM",
-      "home": "Manchester City",
-      "away": "Tottenham",
-      "matchday": 19
-    },
-    {
-      "date": "2027-01-05",
-      "time": "02:30 PM",
-      "home": "Arsenal",
-      "away": "Brentford",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-05",
-      "time": "02:30 PM",
-      "home": "Brighton",
-      "away": "Bournemouth",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-05",
-      "time": "02:30 PM",
-      "home": "Nottingham Forest",
-      "away": "Hull City",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-05",
-      "time": "02:30 PM",
-      "home": "Everton",
-      "away": "Aston Villa",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-05",
-      "time": "03:15 PM",
-      "home": "Sunderland",
-      "away": "Liverpool",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-06",
-      "time": "02:30 PM",
-      "home": "Fulham",
-      "away": "Tottenham",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-06",
-      "time": "02:30 PM",
-      "home": "Crystal Palace",
-      "away": "Chelsea",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-06",
-      "time": "02:30 PM",
-      "home": "Ipswich Town",
-      "away": "Coventry City",
-      "matchday": 20
-    },
-    {
-      "date": "2027-01-06",
-      "time": "03:15 PM",
-      "home": "Leeds United",
-      "away": "Manchester City",
-      "matchday": 20
+      "hg": 1,
+      "ag": 1,
+      "matchday": 17
     }
   ],
+  "fixtures": [],
   "hist_season": {
     "season": "2025-26",
     "pj_per_team": 38,
