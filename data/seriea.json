@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-27T02:12:18.141785+00:00",
+    "last_updated": "2026-12-28T02:37:26.397020+00:00",
     "avg_goals": 1.3,
     "total_matches": 168,
     "total_goals": 517,
@@ -1823,6 +1823,20 @@
       "time": "12:00 PM",
       "home": "Atalanta",
       "away": "Como",
+      "matchday": 18
+    },
+    {
+      "date": "2027-01-07",
+      "time": "02:45 PM",
+      "home": "Napoli",
+      "away": "Cagliari",
+      "matchday": 18
+    },
+    {
+      "date": "2027-01-07",
+      "time": "12:30 PM",
+      "home": "Sassuolo",
+      "away": "Udinese",
       "matchday": 18
     }
   ],
