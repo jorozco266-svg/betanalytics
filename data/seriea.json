@@ -4,7 +4,7 @@
     "league_key": "seriea",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-28T02:37:26.397020+00:00",
+    "last_updated": "2026-12-30T03:13:29.449199+00:00",
     "avg_goals": 1.3,
     "total_matches": 168,
     "total_goals": 517,
@@ -1838,6 +1838,27 @@
       "home": "Sassuolo",
       "away": "Udinese",
       "matchday": 18
+    },
+    {
+      "date": "2027-01-09",
+      "time": "02:45 PM",
+      "home": "Bologna",
+      "away": "Genoa",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-09",
+      "time": "09:00 AM",
+      "home": "Monza",
+      "away": "Frosinone",
+      "matchday": 19
+    },
+    {
+      "date": "2027-01-09",
+      "time": "12:00 PM",
+      "home": "Roma",
+      "away": "AC Milan",
+      "matchday": 19
     }
   ],
   "hist_season": {

@@ -4,11 +4,11 @@
     "league_key": "premier",
     "season": "current",
     "source": "footballdata",
-    "last_updated": "2026-12-29T18:38:28.477584+00:00",
+    "last_updated": "2026-12-30T03:13:28.478976+00:00",
     "avg_goals": 1.4,
-    "total_matches": 172,
-    "total_goals": 480,
-    "avg_real": 1.395
+    "total_matches": 175,
+    "total_goals": 487,
+    "avg_real": 1.391
   },
   "standings": [
     {
@@ -23,23 +23,33 @@
     },
     {
       "team": "Manchester City",
-      "pj": 17,
+      "pj": 18,
       "gf": 34,
       "ga": 22,
       "w": 10,
-      "d": 4,
+      "d": 5,
       "l": 3,
-      "pts": 34
+      "pts": 35
     },
     {
       "team": "Brighton",
-      "pj": 17,
-      "gf": 36,
-      "ga": 11,
+      "pj": 18,
+      "gf": 37,
+      "ga": 12,
       "w": 10,
-      "d": 3,
+      "d": 4,
       "l": 4,
-      "pts": 33
+      "pts": 34
+    },
+    {
+      "team": "Leeds United",
+      "pj": 18,
+      "gf": 27,
+      "ga": 14,
+      "w": 8,
+      "d": 6,
+      "l": 4,
+      "pts": 30
     },
     {
       "team": "Liverpool",
@@ -62,16 +72,6 @@
       "pts": 28
     },
     {
-      "team": "Leeds United",
-      "pj": 17,
-      "gf": 22,
-      "ga": 14,
-      "w": 7,
-      "d": 6,
-      "l": 4,
-      "pts": 27
-    },
-    {
       "team": "Brentford",
       "pj": 17,
       "gf": 29,
@@ -92,16 +92,6 @@
       "pts": 26
     },
     {
-      "team": "Hull City",
-      "pj": 17,
-      "gf": 23,
-      "ga": 17,
-      "w": 6,
-      "d": 7,
-      "l": 4,
-      "pts": 25
-    },
-    {
       "team": "Newcastle",
       "pj": 17,
       "gf": 26,
@@ -112,14 +102,24 @@
       "pts": 25
     },
     {
-      "team": "Tottenham",
-      "pj": 17,
-      "gf": 18,
-      "ga": 17,
+      "team": "Hull City",
+      "pj": 18,
+      "gf": 23,
+      "ga": 22,
       "w": 6,
-      "d": 5,
+      "d": 7,
+      "l": 5,
+      "pts": 25
+    },
+    {
+      "team": "Tottenham",
+      "pj": 18,
+      "gf": 19,
+      "ga": 18,
+      "w": 6,
+      "d": 6,
       "l": 6,
-      "pts": 23
+      "pts": 24
     },
     {
       "team": "Bournemouth",
@@ -133,13 +133,13 @@
     },
     {
       "team": "Everton",
-      "pj": 17,
+      "pj": 18,
       "gf": 18,
       "ga": 25,
       "w": 4,
-      "d": 6,
+      "d": 7,
       "l": 7,
-      "pts": 18
+      "pts": 19
     },
     {
       "team": "Nottingham Forest",
@@ -1608,30 +1608,33 @@
       "hg": 1,
       "ag": 1,
       "matchday": 17
+    },
+    {
+      "date": "2026-12-29",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "hg": 0,
+      "ag": 5,
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-29",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "hg": 1,
+      "ag": 1,
+      "matchday": 18
+    },
+    {
+      "date": "2026-12-29",
+      "home": "Everton",
+      "away": "Manchester City",
+      "hg": 0,
+      "ag": 0,
+      "matchday": 18
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-29",
-      "time": "02:30 PM",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-29",
-      "time": "02:30 PM",
-      "home": "Tottenham",
-      "away": "Brighton",
-      "matchday": 18
-    },
-    {
-      "date": "2026-12-29",
-      "time": "03:15 PM",
-      "home": "Everton",
-      "away": "Manchester City",
-      "matchday": 18
-    },
     {
       "date": "2026-12-30",
       "time": "02:30 PM",
